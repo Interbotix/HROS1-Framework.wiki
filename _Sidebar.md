@@ -21,9 +21,11 @@
 * [[cmd_demo]]
 
 **Edison Yocto Build & Notes**
+* [[Flashing Edison Image]]
 * [[Library Dependencies]]
 * [[Compiling]]
 
 **Raspberry Pi Build & Notes**
+* [[Flashing Raspian Image]]
 * [[Library Dependencies]]
 * [[Compiling]]
