@@ -60,7 +60,17 @@ configure
 
 make/compile
 `$ make`
+
+install
+
 `$ sudo make install`
+
+Move back to the home directory and delete the node installer files 
+
+`cd ../`
+rm node-v0.12.1.tar.gz
+rm -rf node-v0.12.1
+
 
 <a name="frameworkSetup"></a>
 ### Framework Repository Setup
