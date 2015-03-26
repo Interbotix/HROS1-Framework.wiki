@@ -40,7 +40,7 @@ As before, if you see a prompt
 Type 'Y' and hit return/enter to continue.
 
 Install Node.js server
-apt-get installs an older version of Node.js, so instead Node.js must be built from source. 
+apt-get installs an older version of Node.js, so instead Node.js must be built from source. Note that on the Raspbery Pi this can take 1-2 hours. 
 
 Download the latest version of Node.js, 1.12.1 as of this writing
 
