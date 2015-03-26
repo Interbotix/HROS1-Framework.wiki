@@ -1,6 +1,7 @@
-## Flash Edison Image - Ubuntu
+## Flash Edison Image - Ubuntu Host Machine
 
-Prereqs: screen, dfutil 
+Prereqs: 
+`$ apt-get install screen dfu-util`
 
 1. If Edison hasn't been booted before, needs to boot one time completely before flashing.
 2. Plug in both USB ports on Edison Mini Breakout. 
@@ -11,8 +12,11 @@ Prereqs: screen, dfutil
 7. You should see flashing dialogue:
 
 `$ ~/toFlash-BlueZ4# ./flashall.sh 
+
 Using U-Boot target: edison-blankcdc
+
 Now waiting for dfu device 8087:0a99
+
 Please plug and reboot the board
 Flashing IFWI
 ##################################################] finished!
