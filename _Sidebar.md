@@ -1,17 +1,18 @@
 ### [[Home]]
 
 **Guides & General Info**
-* [[Quickstart Guide]]
+* [[Edison Quickstart Guide]]
+* [[RPi Quickstart Guide]]
 * [[Hardware Overview]]
 * [[3D Models]]
 * [[Troubleshooting]]
 
-**HR-OS5 Framework**
+**HR-OS1 Framework**
 * [[Data]]
 * [[Framework]]
 * [[Linux]]
 
-**HR-OS5 Projects**
+**HR-OS1 Projects**
 * [[dxl_monitor]]
 * [[rme]]
 * [[node_server]]
@@ -19,7 +20,10 @@
 * [[ps3_demo]]
 * [[cmd_demo]]
 
-
-**Ubuntu Dependencies & Notes**
+**Edison Yocto Build & Notes**
 * [[Library Dependencies]]
-* [[Compiling]]
+* [[Edison Compiling]]
+
+**Raspberry Pi Build & Notes**
+* [[Library Dependencies]]
+* [[RPi Compiling]]
