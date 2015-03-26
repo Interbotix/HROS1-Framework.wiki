@@ -19,7 +19,8 @@ enter the password 'raspberry'
 
 ### Library Dependencies
 
-If you're using the stock HR-OS1 Raspberry Pi image, the following dependencies should already be set up on your computer. Running these commands will not hurt if you already have the dependencies installed. 
+If you're using the stock HR-OS1 Raspberry Pi image, the following dependencies should already be set up on your computer. Running these commands will not hurt if you already have the dependencies installed. If you are working from an image that came with your HR-OS1 or the stock image, you can  [skip to setting up the framework](#frameworkSetup)
+
 
 Check / get the latest packages
 `$ sudo apt-get update && sudo apt-get upgrade`
@@ -43,24 +44,25 @@ apt-get installs an older version of Node.js, so instead Node.js must be built f
 
 Download the latest version of Node.js, 1.12.1 as of this writing
 
-`wget http://nodejs.org/dist/v0.12.1/node-v0.12.1.tar.gz`
+`$ wget http://nodejs.org/dist/v0.12.1/node-v0.12.1.tar.gz`
 
 unpack the file
 
-`tar -xzf node-v0.12.1.tar.gz`
+`$ tar -xzf node-v0.12.1.tar.gz`
 
 move to the unpacked directory
 
-`cd node-v0.12.1`
+`$ cd node-v0.12.1`
 
 configure
 
-`./configure`
+`$ ./configure`
 
 make/compile
-`make`
-`sudo make install`
+`$ make`
+`$ sudo make install`
 
+<a name="frameworkSetup"></a>
 ### Framework Repository Setup
 
 First we must install dependencies for the Framework and clone a fresh copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
