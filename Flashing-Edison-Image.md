@@ -10,7 +10,7 @@ Prereqs: screen, dfutil
 6. In UART console terminal: `$ reboot`
 7. You should see flashing dialogue:
 
-`root@andrew-G750JM:/home/andrew/Documents/Dev/toFlash-BlueZ4# ./flashall.sh 
+`$ ~/toFlash-BlueZ4# ./flashall.sh 
 Using U-Boot target: edison-blankcdc
 Now waiting for dfu device 8087:0a99
 Please plug and reboot the board
