@@ -3,17 +3,38 @@ Please read through the [[Hardware Overview]] before attempting this QuickStart 
 ### Power On & Login
 
 1. Position Robot into neutral sitting position, shown here (picture). Ensure main power switch is in off position.
-2. Plug in HDMI & USB keyboard/mouse. 
-3. ......
-4. Turn robot on.
-5. Login-
-`Username: raspberry`
-`pw: pi`
-6. WIFI stuff goes here
+2. Plug in a monitor via the HDMI port. 
+3. Plug in a keyboard, mouse, Wifi Dongle, and ArbotiX Pro via the 4 USB ports. NOTE: If you wish to test bluetooth while using a keyboard/mouse, you may need to get a USB hub.
+4.Verify your power connections from the ArbotiX Pro to the Raspberry Pi are correct
+5. Turn robot on by flipping the switch on the back of the robot.
+6. You will see a command line interface as the robot boots up. Eventually you will see the prompt
+hros1 login:
+enter the username 'pi'
+You will now see the prompt
+password:
+enter the password 'raspberry'
+
+7. type 'startx' to enter the raspberry pi GUI
+. WIFI stuff goes here
 
 ### Library Dependencies
 
-Testing, 1234.
+If you're using the stock HR-OS1 Raspberry Pi image, the following dependencies should already be set up on your computer. Running these commands will not hurt if you already have the dependencies installed. 
+
+Check / get the latest packages
+`$ sudo apt-get update && sudo apt-get upgrade`
+You may see a prompt
+`Do you want to continue [Y/n]? `
+Type 'Y' and hit return/enter to continue.
+
+
+Install various dependencies for the HR-OS1 Framework
+`$ sudo apt-get install build-essential git libncurses5-dev libjpeg-dev mplayer`
+`$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
+As before, if you see a prompt
+`Do you want to continue [Y/n]? `
+Type 'Y' and hit return/enter to continue.
+
 
 ### Framework Repository Setup
 
@@ -24,7 +45,15 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 
 * We install the Framework in the home folder.
 
+Use this command to make sure your in the pi user home directory
+`$ cd ~`
+
+Now clone the latest version of the repository to your local machine
 `$ git clone https://github.com/Interbotix/HROS1-Framework.git`
+
+To check that everything worked, type
+`$ ls ~`
+You should see several folders including 'HROS1-Framework'. This is the folder that will hold all of your robot's code.
 
 * Change directory to HROS1-Framework: `$ cd HROS1-Framework`
 
