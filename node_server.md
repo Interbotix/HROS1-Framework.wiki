@@ -1,0 +1,62 @@
+# Overview of node_server
+
+**Node.js API Server for HR-OSX Humanoid Robots**
+
+* [node_server project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/node_server)
+
+This project allows the use of a Node.js API Server. This node_server project connects to the HR-OSX-Framework libraries via Linux/build/api_wrapper/api_wrapper.so The api_wrapper.so has basic high-level functions of the robot exposed to the node_server API, allowing users to send high-level commands such as "walk on/off, walk forward/back X speed, Turn left/right Y degree/sec, play action page X, etc"
+
+It uses a socket server connection over IP to communicate with a Hello World app on a remote device (Android Tablet, etc). 
+
+# Getting Started
+
+Ensure these are installed via root user or sudo.
+
+### node_server dependencies & install
+
+Dependencies: (installed via package.json file)
+* node.js http://nodejs.org
+* python v 2.7
+* make
+* GCC
+
+Change Directory to your node_server project folder:
+
+`$ cd path/to/HROSXFramework/Linux/project/node_server`
+
+Install dependencies via npm install, using package.json file within node_server:
+
+`$ npm install`
+
+This installs socket.io, ffi, node-gyp, and grunt.
+
+
+To launch the node_server app.js program:
+
+`$ node app.js`
+
+**Optional:**
+If you would like to build a minimal version of the node server, dev dependencies are required:
+
+`$ npm install --dev`
+
+Lint node.js install:
+
+`$ grunt`
+
+To launch the minimized node_server app.js program:
+
+`$ node node-app.min.js`
+
+### node_server start on boot
+*  HR-OS5 Humanoid Research Robot
+	*  Use upstart to start node server
+
+*  HR-OS1 Humanoid Robot
+	*  Use init.d to start node server
+
+### node_server & Android App 'Hello World' walkthrough
+
+
+# References
+* <http://nodejs.org/documentation/>

@@ -1,0 +1,3 @@
+The dxl_monitor program is a utility for managing your Dynamixel sensors and CM-730/Arbotix subcontroller register values. This program can be used to assign network IDs, change limits, monitor heat and load, as well modify register table values on the subcontroller. 
+
+[Robotis Darwin-OP Documentation on dxl_monitor](http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development/tools/dynamixel_monitor.htm)
