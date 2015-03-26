@@ -43,23 +43,23 @@ apt-get installs an older version of Node.js, so instead Node.js must be built f
 
 Download the latest version of Node.js, 1.12.1 as of this writing
 
-'wget http://nodejs.org/dist/v0.12.1/node-v0.12.1.tar.gz'
+`wget http://nodejs.org/dist/v0.12.1/node-v0.12.1.tar.gz`
 
 unpack the file
 
-'tar -xzf node-v0.12.1.tar.gz'
+`tar -xzf node-v0.12.1.tar.gz`
 
 move to the unpacked directory
 
-'cd node-v0.12.1'
+`cd node-v0.12.1`
 
 configure
 
-'./configure'
+`./configure`
 
 make/compile
-'make'
-'sudo make install'
+`make`
+`sudo make install`
 
 ### Framework Repository Setup
 
