@@ -1,6 +1,6 @@
-Welcome to the HROS5-Framework wiki! This Wiki is intended to give additional information about using this software framework with the [HR-OS5 Humanoid Research Robot](http://www.trossenrobotics.com/HR-OS5).
+Welcome to the HROS1-Framework wiki! This Wiki is intended to give additional information about using this software framework with the [HR-OS1 Humanoid Research Robot](http://www.trossenrobotics.com/HR-OS1).
 
-HROS5-Framework, based on Darwin-OP framework, is a collaborative software project based on the open source Darwin-OP Framework, with the intent to continue development, implement an API to expose higher level functions of the framework, and develop additional features.
+HROS1-Framework, based on Darwin-OP framework, is a collaborative software project based on the open source Darwin-OP Framework, with the intent to continue development, implement an API to expose higher level functions of the framework, and develop additional features.
 
 References and recommended reading:
 * [Original Darwin-OP Framework source code](https://sourceforge.net/projects/darwinop/)
