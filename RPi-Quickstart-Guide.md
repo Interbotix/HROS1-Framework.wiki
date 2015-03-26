@@ -29,12 +29,37 @@ Type 'Y' and hit return/enter to continue.
 
 
 Install various dependencies for the HR-OS1 Framework
+
 `$ sudo apt-get install build-essential git libncurses5-dev libjpeg-dev mplayer`
+
 `$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
+
 As before, if you see a prompt
 `Do you want to continue [Y/n]? `
 Type 'Y' and hit return/enter to continue.
 
+Install Node.js server
+apt-get installs an older version of Node.js, so instead Node.js must be built from source. 
+
+Download the latest version of Node.js, 1.12.1 as of this writing
+
+'wget http://nodejs.org/dist/v0.12.1/node-v0.12.1.tar.gz'
+
+unpack the file
+
+'tar -xzf node-v0.12.1.tar.gz'
+
+move to the unpacked directory
+
+'cd node-v0.12.1'
+
+configure
+
+'./configure'
+
+make/compile
+'make'
+'sudo make install'
 
 ### Framework Repository Setup
 
