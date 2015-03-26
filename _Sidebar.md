@@ -22,8 +22,8 @@
 
 **Edison Yocto Build & Notes**
 * [[Library Dependencies]]
-* [[Edison Compiling]]
+* [[Compiling]]
 
 **Raspberry Pi Build & Notes**
 * [[Library Dependencies]]
-* [[RPi Compiling]]
+* [[Compiling]]
