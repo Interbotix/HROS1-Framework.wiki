@@ -9,7 +9,7 @@ Please read through the [[Hardware Overview]] before attempting this QuickStart 
 5. Login-
 `Username: root`
 no password
-6. configure-edison --setup
+6. configure_edison --setup
 7. Connect to wifi, set password and hostname of Edison.
 
 ### Framework Repository Setup
