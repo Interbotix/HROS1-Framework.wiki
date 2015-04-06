@@ -1,6 +1,6 @@
 # Overview of ps3_demo
 
-* [ps3_demo project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/ps3_demo)
+* [ps3_demo project](https://github.com/Interbotix/HROS1-Framework/tree/master/Linux/project/ps3_demo)
 
 This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. Please note, this is a very rough and unfinished demo mostly used for a few basic demonstrations.  Use this demo with extreme caution and read through all of the documentation before running it. It IS possible to damage the robot if you are not careful with the controls (ie: attempt walking while sitting). The next release will greatly simplify the control of the robot, and will include safety failsafes and a state-check to make sure improper actions cannot be triggered.
 
@@ -8,34 +8,35 @@ This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control b
 
 ### Bluetooth & ps3_demo dependencies: 
 
-`$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
+We are currently using a Yocto build with Bluez4. Bluez5 has builtin SixAxis support but the bluetooth daemon interface has changed, and thus we will need to update a few things to bring code up to Bluez5+ support. 
 
 ### Pairing the SixAxis controller to your Robot
+
 The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder.
 
-1. Connect the controller to a USB port.
-2. Run sixpair `$ sudo ./sixpair`
+1. Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
+2. Run sixpair `$ ./sixpair`
 3. sixpair will echo:
 `Current Bluetooth master: xx:xx:xx:xx:xx:xx`
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
-4. Disconnect the USB cable
+4. Disconnect the USB cable (NOte: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Note: The included sixpair folder should have a compiled copy ready to run on Ubuntu-64, however if you need to compile it on another OS or have any issues with it, it can be re-compiled with: `$ gcc -o sixpair sixpair.c -lusb`
+Note: The included sixpair folder should have a compiled copy ready to run on x86 32bit Yocto-Edison & RPi Debian builds, however if you need to compile it on another OS or have any issues with it, it can be re-compiled with: `$ gcc -o sixpair sixpair.c -lusb`
 
 ### Compiling ps3_demo
 The Makefile for ps3_demo is found here: 
 
-`HROS5-Framework/Linux/project/ps3_demo` 
+`HROS1-Framework/Linux/project/ps3_demo` 
 
-To compile ps3_demo: `sudo make all`
+To compile ps3_demo: ` make all`
 
-### ps3_demo walkthrough
+### ps3_demo walkthrough NOTE: Written for HR-OS5
 
 Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing.
 
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
 2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect.
-3. To start the demo, execute the start_ps3_demo script. `& sudo ./start_ps3_demo` This will move the robot into the sitting position and await for a connection with the Sixaxis before continuing. _Note: the start_ps3_demo & stop_ps3_demo scripts have hard-written calls to /HROS5-Framework/Linux/project/ps3_demo/demo. These paths will have to be updated if you installed the Framework outside of the root._
+3. To start the demo, execute the start_ps3_demo script. `& sudo ./start_ps3_demo` This will move the robot into the sitting position and await for a connection with the Sixaxis before continuing.
 4. Press the PS button on the Sixaxis controller. All 4 LEDs should blink rapidly until connection is made to the robot. Upon connection the Sixaxis will vibrate once and then assign a single LED to indicate channel. Press the PS button again to toggle standby mode, when in standby the robot will not respond to commands and all 4 LEDs will sequentially light up indicating standby. DO NOT set down the controller before putting it into standby mode.
 5. From the robot's sitting position, press Triangle to move the robot into Walk Ready.
 6. Once in Walk Ready position, use the Left Joystick to test head movement. If the head is colliding with any of the frame or 3D shell components, you may need to adjust the CW/CCW Angle limits of the head servos using the [[dxl_monitor]] utility.
@@ -43,7 +44,7 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 8. From Walk Ready, press 'D-Pad Up' to turn the Walking Cycle On. The robot should be taking steps in place, moving forward very slightly. If the robot is not stably walking in place, press 'D-Pad Down' to stop the Walking Cycle immediately. 
 9. With the Walk Cycle turned on, very slowly push the Right Joystick forward to walk the robot forward. Slowly bring the joystick back to center. Slowly push the Right Joystick Left to test turning. Return to center and press 'D-Pad Down' to stop the Walking Cycle.
 10. Press the 'X' button to sit the robot down.
-11. Run `$ sudo ./stop_ps3_demo` to end the demo.
+11. Run `$  ./stop_ps3_demo` to end the demo.
 
 # Sixaxis controller mapping
 * Cross - Sit
