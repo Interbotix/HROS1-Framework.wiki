@@ -1,31 +1,25 @@
 ### Robot Hardware Architecture
-* [Main CPU](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#intel-nuc-sbc) - This is the [Intel NUC D54250WYB SBC](http://www.intel.com/content/www/us/en/nuc/nuc-board-d54250wyb.html), and is robot's main CPU which runs an Ubuntu 14.04 LTS Operating System. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
-* [Subcontroller](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#subcontroller) - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
-* [Dynamixels](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) - These are the actuators which comprise the majority of the robot's internal structure and joints. They communicate on a 1-3mbps half-duplex TTL serial bus, connected to the Main CPU through the Subcontroller.
+* [Main CPU] - This is Intel Edison or Raspberry Pi 2, depending upon your robot's configuration. The HR-OS1 Framework is installed to the OS to communicate to the Subcontroller.
+* [Subcontroller](https://github.com/Interbotix/HROS1-Framework/wiki/Hardware-Overview#subcontroller) - This is the Arbotix-Pro ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
+* [Dynamixels](https://github.com/Interbotix/HROS1-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) - These are the actuators which comprise the majority of the robot's internal structure and joints. They communicate on a 1-3mbps half-duplex TTL serial bus, connected to the Main CPU through the Subcontroller.
 
 ### Power Connections
-* The main power switch is located between the legs, on the underside of the torso. Flip the switch towards the front of the robot to enable main power, flip the switch towards the rear of the robot to disable main power. Do not attempt to disable power while robot is actively walking, rather pull the power plug from the back of the robot in case of emergency or uprising. 
-* This main power switch harness handles switching the main power on/off. The output goes to the robot's Subcontroller, which in turn supplies power to the Intel NUC SBC. The input of this connection is the Black/Red power cable terminated in a Male Deans T-Connector plug coming out of the back of the robot's torso. 
+* The main power switch is located between the legs, on the underside rear of the torso.  Do not attempt to disable power while robot is actively walking, rather pull the power plug from the back of the robot in case of emergency or uprising. 
+* This main power switch harness handles switching the main power on/off. The output goes to the robot's Subcontroller, which in turn supplies power to the Main CPU. The input of this connection is the Black/Red power cable terminated in a Male Deans T-Connector plug coming out of the back of the robot's torso. 
 * Tethered power can be supplied to the robot via the included 12v 10amp power supply + Barrel Jack to Female Deans T-Connector adapter. Powering the robot via 12v 10amp Power Supply should be reserved for basic testing, programming, and motion page creation only. While the robot can technically walk using this power supply, the servos are too powerful to operate at full torque while on tethered power and can cause instability. To test walking gaits and remote control demos, please power the robot using the integrated LiPo batteries.
 
 ### LiPo battery power
 * [LiPo Battery Guide](http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide)
-* Battery power can be supplied to the robot for untethered use via the integrated pair of 2S 7.4v 4000mAh LiPo batteries. These two batteries are connected in series using the supplied Y-Splitter Series LiPo Cable. The Y-Splitter has two Male T-Connector plugs and one Female T-Connector plug. The Male plugs are connected to each respective battery pack, and the Female plug is connected to the main power input. (Picture)
+* Battery power can be supplied to the robot for untethered use via the 3S 2100mAh Lipo Battery. (Picture)
 * Always use a LiPo Battery Monitor when operating the robot on untethered battery power. If the batteries are drained too low, the robot will become unstable and the batteries can be damaged. 
 * Please use caution charging or using LiPo Batteries. These batteries can cause fires if improperly used, charged, or discharged. We recommend removing the batteries prior to charging the robot, and to never leave the batteries unattended while charging.
 * If the LiPo Battery Monitor signals alarm indicating low voltage: immediately cease operation of the robot, move into a sitting position, and initiate a complete shut down before turning off main power switch. 
 
-### Intel NUC SBC
-* The Intel NUC power button is located on the front-right corner of the board. By default, this must be pressed briefly to initiate a boot-up of the NUC. It can be reached through the right-side venting holes of the torso shelling using the included hex driver. 
-* The robot can be configured to automatically power on the NUC when the main power is applied by going into the BIOS (F2 key at POST) of the NUC and configuring:
- `Advanced Options > Power > After Power Failure: Power On`
-* [Intel NUC BIOS Glossary.](http://download.intel.com/support/motherboards/desktop/sb/biosglossary_nuc_v02.pdf)
 
 ### Subcontroller
 * The Subcontroller handles power management & Communication with the Dynamixels, I/O breakouts, serial communications, and contains the robot's IMU (Intertial Measurement Unit) for balance. 
 * Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
-* The Subcontroller interfaces with the HR-OS5 Framework using the [CM730 Library](https://github.com/Interbotix/HROS5-Framework/blob/master/Framework/src/CM730.cpp) within the Framework folder, and the [LinuxCM730](https://github.com/Interbotix/HROS5-Framework/blob/master/Linux/build/LinuxCM730.cpp) Library to handle OS-specific functions.
-* Beta HR-OS5 units shipped with the Robotis CM-730 subcontroller, which is being replaced by the Arbotix-Pro. Software and general usage should be very similar between the two, more details will be available upon release of Arbotix-Pro.
+* The Subcontroller interfaces with the HR-OS1 Framework using the [CM730 Library](https://github.com/Interbotix/HROS1-Framework/blob/master/Framework/src/CM730.cpp) within the Framework folder, and the [LinuxCM730](https://github.com/Interbotix/HROS1-Framework/blob/master/Linux/build/LinuxCM730.cpp) Library to handle OS-specific functions.
 
 Additional Info:
 * [CM730 & PlatformCM730 Darwin-OP Code Reference](
@@ -47,16 +41,14 @@ Robotis Dynamixels are the top-tier actuator choice in the industry for research
 frames
 * 3D models, dimensional drawings, full documentation available
 
-The HR-OS5 Humanoid Research Robot uses the following Dynamixel Servos:
-* 12x [MX-106T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-106t-dynamixel-robot-servo.aspx)
-* 6x [MX-64T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-64t-dynamixel-robot-servo.aspx)
-* 2x [MX-28T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-28t-dynamixel-robot-servo.aspx)
+The HR-OS1 Humanoid Robot uses the following Dynamixel Servos:
+* 20x [AX-12A Dynamixel Actuator](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
 
 More information on Dynamixel communication protocols and specifications can be found on the links above, or directly from the [Robotis e-Manual website](http://support.robotis.com/en/techsupport_eng.htm#product/dxl_main.htm).
 
 * [DXL 1.0 Communication Protocol](http://support.robotis.com/en/techsupport_eng.htm#product/dynamixel/dxl_communication.htm)
 
-### HR-OS5 Dynamixel ID Assignments
+### HR-OS1 Dynamixel ID Assignments
 
 * ID_R_SHOULDER_PITCH     = 1
 * ID_L_SHOULDER_PITCH     = 2
