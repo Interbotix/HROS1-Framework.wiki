@@ -14,7 +14,9 @@ no password
 
 ### Framework Repository Setup
 
-First we must install dependencies for the Framework and clone a fresh copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
+The custom Edison build we use has all dependencies for the Framework pre-installed.
+
+First we must and clone a fresh copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
 
 
 1) Clone HROS1-Framework Github Repo
