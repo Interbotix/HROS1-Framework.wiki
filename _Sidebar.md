@@ -18,7 +18,6 @@
 * [[node_server]]
 * [[walk_tuner]]
 * [[ps3_demo]]
-* [[cmd_demo]]
 
 **Edison Yocto Build & Notes**
 * [[Flashing Edison Image]]
