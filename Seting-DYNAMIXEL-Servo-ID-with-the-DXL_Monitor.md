@@ -1,4 +1,4 @@
-The HR-OS1 Framework comes with a program 'DXL_Monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos.
+The HR-OS1 Framework comes with a program 'dxl_Monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the video below to see an video tutorial on how to ID servos using the DYNAMIXEL MONITOR
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v= lf1aIORNOAw
 " target="_blank"><img src="http://img.youtube.com/vi/lf1aIORNOAw/0.jpg" 
@@ -8,3 +8,22 @@ alt="ID Servos HR-OS1" width="240" height="180" border="10" /></a>
 Before you can use the DYNAMIXEL Monitor you'll need to have your electronics setup and have the HR-OS1 Framework downloaded and compiled. 
 
 By default, all of the AX-12A servos come factory set to ID #1. For the robot to function correctly, each servo needs to be set to a unique ID. Using the DYNAMIXEL monitor you can change the ID of each servo to a new desired ID. If you have multiple servos with the same ID # on the DYNAMIXEL chain, you will see erratic behavior. Because of this, you should only have one servo plugged in at a time while setting the IDs of your servo.
+
+The DYNAMIXEL Monitor will allow us to set the servo ID and test the servo by writing to the servo's register table. The DYNAMIXEL register table stores data that controls the servo as well as data that the servo has collected from its sensors. A full list of the servo's register table can be found on the <a href="http://support.robotis.com/en/product/dynamixel/ax_series/dxl_ax_actuator.htm">AX-12A E-manual</a>. We will be focusing on register **3** the ID register and registers **30/31** the Goal Position Register.
+
+First, move to your home directory
+    cd ~
+Now move into the DXL_Monitor directory
+    cd HROS1-Framework/Linux/project/dxl_monitor
+If you have previously compiled the DYNAMIXEL Monitor and are recompiling it because of code changes, to a make clean operation to remove old files
+    make clean
+Now compile the files using the make all command
+    make all
+Once you see the command prompt, issue the list command
+    ls
+You should see a file called 'dxl_monitor'. You can start the program using the following command
+    ./dxl_monitor
+
+You should now see a list of servos 1-20 as well as the ArbotiX pro (ID # 200). The ArbotiX pro should have an 'OK' message next to it while the other 20 servos have a 'fail' message. Now you can plug in your first servo. Once the servo is plugged in, issue a scan command to rescan the servo chain
+    scan
+Now you should see 'OK' next to servo #1. We do not need to do any special commands to set the ID for servo #1, but we will test it by sending a positional command. 
