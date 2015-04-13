@@ -11,6 +11,12 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 	<li>1 x USB on-the-go cable
 </ul>
 
+Click the image below to see a full video tutorial on how to setup the electronics and framework.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v= 50vwtcKzW5s
+" target="_blank"><img src="http://img.youtube.com/vi/50vwtcKzW5s/0.jpg" 
+alt="ID Servos HR-OS1" width="240" height="180" border="10" /></a>
+
 
 ##Mount the Intel Edison 
 Look at the underside of the Intel Edison board and locate the 70-pin connector. You will need to match this connector up with the 70-pin connector on the mini breakout board. Once you have the correct orientation you can lower the Edison onto the screw posts on the mini breakout board. Gently push the edison down until the 70-pin connectors snap together.
