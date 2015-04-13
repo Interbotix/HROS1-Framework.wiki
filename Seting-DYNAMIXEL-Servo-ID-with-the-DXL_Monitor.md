@@ -1,3 +1,4 @@
+
 The HR-OS1 Framework comes with a program 'dxl_monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the image below to see an video tutorial on how to ID servos using the DYNAMIXEL Monitor
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v= lf1aIORNOAw
@@ -44,7 +45,7 @@ You should now see a list of servos 1-20 as well as the ArbotiX pro (ID # 200). 
 
 to see a list of all the available commands.
 
-Now you can plug in your first servo. Once the servo is plugged in, issue a scan command to rescan the servo chain
+Now you can plug in your first servo. Take a 3-pin cable and plug one end into the back of your servo (either of the 2 ports will work, they are electrically identical). Plug the other end into one of the five 3-pin ports along the side of the ArbotiX Pro board. Do not plug the servo into the 3-pin port labeled 'CPU Power only' Once the servo is plugged in, issue a scan command to rescan the servo chain
 
 `scan`
 
@@ -77,6 +78,274 @@ You should see the same report as before, ID #1 should have a 'OK' next to it. T
 again. This time however, we need to change the ID value to <strong>2</strong>. To do this we will need to <strong>wr</strong>ite to the register <strong>3</strong the value <strong>2</strong>
 
 `wr 3 2`
+
+Once we've set the new ID, the command prompt should also change to reflect that we're directing commands to ID # 2. We can now test the servo just as we did before
+
+`wr 30 0`
+`wr 30 512`
+
+Once the servo is IDed and tested, unplug the servo  and attach the sticker to it. You can now repeat the process for the other 18 servos. At the bottom of this article we've listed all the commands for all IDing/testing all the servos.
+
+After you have set the IDs on all of your servos, you will want to plug all of the servos into the ArbotiX Pro. Plug one servo directly into the ArbotiX Pro with a 3-pin cable. Use another 3-pin cable to connect the open port on the first servo into the next servo. Repeat this process until you have a chain with all 20 servos. Now perform a scan in the DYNAMIXEL monitor
+
+`scan`
+
+you should see an 'OK' message next to all 20 of the servos - this means that you've correctly set the IDs on all of your servos. You can now move on to the <a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">HR-OS1 Assembly Guide</a>
+
+
+
+Unplug and sticker servo # 2, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 3`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 3, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 4`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 4, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 5`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 5, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 6`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 6, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 7`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 7, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 8`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 8, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 9`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 9, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 10`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 10, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 11`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 11, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 12`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 12, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 13`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 13, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 14`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 14, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 15`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 15, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 16`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 16, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 17`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 17, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 18`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 18, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 19`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo #19, plug In a new servo.
+
+`scan`
+
+`id 1`
+
+`wr 3 20`
+
+`wr 30 0`
+
+`wr 30 512`
+
+
+Unplug and sticker servo # 20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
