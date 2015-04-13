@@ -112,7 +112,7 @@ Compile core framework libraries:
 
 `$ sudo make all`
 
-* Ensure that no errors(warnings are OK)  and that the `darwin.a` library object has been created. Type the following command to list the contents of the lib folder 
+Ensure that no errors(warnings are OK)  and that the `darwin.a` library object has been created. Type the following command to list the contents of the lib folder 
 
 `$ ls ~/HROS1-Framework/Linux/lib`
 
