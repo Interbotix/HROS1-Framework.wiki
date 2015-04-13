@@ -4,7 +4,7 @@ HROS1-Framework, based on Darwin-OP framework, is a collaborative software proje
 
 
 <ul>
-	<li><a href="">Battery Care Instructions</a>
+	<li><a href="http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide">Battery Care Instructions</a>
 	<li>Hardware Overview
 	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - Intel Edison Vs Raspberry Pi</a>
 	<li>Electronics & Framework Setup
