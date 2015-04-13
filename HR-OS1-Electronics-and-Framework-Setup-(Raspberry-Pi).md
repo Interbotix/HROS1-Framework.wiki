@@ -9,6 +9,7 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 	<li>1 x USB to 4-pin adapter board
 	<li>1 x Bluetooth USB Dongle
 	<li>1 x Wifi USB Dongle
+	<li>1 x 8GB SD card with Raspbian installed
 	<li>1 x Keyboard
 	<li>1 x Mouse
 	<li>1 x HDMI Monitor
