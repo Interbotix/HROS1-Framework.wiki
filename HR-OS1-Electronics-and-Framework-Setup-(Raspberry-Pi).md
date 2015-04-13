@@ -97,6 +97,7 @@ First we must update the copy of the repo onto the root filesystem. We use Git t
 1) Update the Git repo
 * Change directory to HROS1-Framework: `$ cd HROS1-Framework`
 * Update the repo
+
 `$ git pull`
 
 
