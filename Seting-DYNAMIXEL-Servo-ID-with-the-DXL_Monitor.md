@@ -13,20 +13,27 @@ The DYNAMIXEL Monitor will allow us to set the servo ID and test the servo by wr
 
 First, move to your home directory
 
-`cd ~
+`cd ~`
 
 Now move into the DXL_Monitor directory
 
-`cd HROS1-Framework/Linux/project/dxl_monitor
+`cd HROS1-Framework/Linux/project/dxl_monitor`
 
 If you have previously compiled the DYNAMIXEL Monitor and are recompiling it because of code changes, to a make clean operation to remove old files
-`make clean
+
+`make clean`
+
 Now compile the files using the make all command
-`make all
+
+`make all`
+
 Once you see the command prompt, issue the list command
-`ls
+
+`ls`
+
 You should see a file called 'dxl_monitor'. You can start the program using the following command
-    ./dxl_monitor
+
+`./dxl_monitor`
 
 You should now see a list of servos 1-20 as well as the ArbotiX pro (ID # 200). The ArbotiX pro should have an 'OK' message next to it while the other 20 servos have a 'fail' message. Now you can plug in your first servo. Once the servo is plugged in, issue a scan command to rescan the servo chain
     scan
