@@ -12,10 +12,13 @@ HROS1-Framework, based on Darwin-OP framework, is a collaborative software proje
 			<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/HR-OS1-Electronics-and-Framework-Setup-(Raspberry-Pi)">Raspberry Pi Setup</a>
 			<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/HR-OS1-Electronics-and-Framework-Setup-(Intel-Edison)">Intel Edison Setup</a>
 		</ul>
-	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Seting-DYNAMIXEL-Servo-ID-with-the-DXL_Monitor">Seting DYNAMIXEL Servo ID 
+	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Seting-DYNAMIXEL-Servo-ID-with-the-DXL_Monitor">Seting DYNAMIXEL Servo ID </a>
 	<li>Pair PS3 Controller to Intel Edison (Intel Edison Only)
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
-	
+	<li>PS3 Demo
+	<li>RME
+	<li>Node.js
+
 </ul>
 
 References and recommended reading:
