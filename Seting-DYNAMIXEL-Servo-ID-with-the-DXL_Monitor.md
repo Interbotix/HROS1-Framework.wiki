@@ -1,4 +1,3 @@
-
 The HR-OS1 Framework comes with a program 'dxl_monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the image below to see an video tutorial on how to ID servos using the DYNAMIXEL Monitor
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v= lf1aIORNOAw
@@ -93,8 +92,8 @@ After you have set the IDs on all of your servos, you will want to plug all of t
 you should see an 'OK' message next to all 20 of the servos - this means that you've correctly set the IDs on all of your servos. You can now move on to the <a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">HR-OS1 Assembly Guide</a>
 
 
-
-Unplug and sticker servo # 2, plug In a new servo.
+##Complete list of commands for IDing servo 3-20
+Plug In a new servo.
 
 `scan`
 
