@@ -3,6 +3,7 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 <ul>
 	<li>1 x Intel Edison
 	<li>1 x Intel Edison Mini Breakout Board
+	<li>1 x ArbotiX Pro
 	<li>1 x 12v 10A Switched Mode Power Supply (SMPS)
 	<li>2 x Power Jumpers (1 red, 1 black)
 	<li>1 x 4-pin cable
