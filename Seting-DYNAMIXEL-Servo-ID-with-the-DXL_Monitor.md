@@ -16,7 +16,9 @@ First, move to your home directory
 `cd ~
 
 Now move into the DXL_Monitor directory
+
 `cd HROS1-Framework/Linux/project/dxl_monitor
+
 If you have previously compiled the DYNAMIXEL Monitor and are recompiling it because of code changes, to a make clean operation to remove old files
 `make clean
 Now compile the files using the make all command
