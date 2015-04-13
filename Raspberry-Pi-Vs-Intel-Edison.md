@@ -3,13 +3,13 @@ Your HR-OS1 kit shipped with 2 choices for the Main CPU - the Intel Edison and t
 #Intel Edison Pros
 * **Power Consumption** The Intel Edison consumes far less power than the Raspberry Pi.
 * **Size** Even with the breakout board, the Intel Edison is much smaller then the Raspberry Pi.
-* **Built in Wifi/Bluetooth**  The Intel Edison does not need extra dongles to ass bluetooth / wifi functionality.
+* **Built in Wifi/Bluetooth**  The Intel Edison does not need extra dongles to add bluetooth / wifi functionality.
 * **Built in FTDI USB-Serial Converter** You can connect the Intel Edison Mini Breakout directly to you computer to open a serial terminal to control the Edison.
 * **More Mature Development/Testing** We have been working with the Intel Edison for much longer than the Raspberry Pi, so the framework is better tested with the Intel Edison.
 
 #Raspberry Pi Pros
 * **USB Ports** The Raspberry Pi has 4 available USB ports to attach devices to.
-* **SD Card Slot** The Rasperry Pi's SD based storage makes it possible to upgrade your disk size. Each HR-OS1 kit ships with an 8GB SD card, compared to the Edison's built in 4gb eMMC storage.
+* **SD Card Slot** The Raspberry Pi's SD based storage makes it possible to upgrade your disk size. Each HR-OS1 kit ships with an 8GB SD card, compared to the Edison's built in 4gb eMMC storage.
 * **Easy access GPIO pins** The Raspberry Pi has 3.3v I/O pins that are easily accessible through the male pin headers. The Intel Edison has 1.8v pins.
 * **Standard Ports** HDMI, ethernet, composite video, and audio ports 
 * **Special Ports ** Camera and display interface ports
