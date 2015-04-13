@@ -17,7 +17,7 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 Click the image below to see a full video tutorial on how to setup the electronics and framework.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=qPJjbAH2kVE
-" target="_blank"><img src="http://img.youtube.com/vi/qPJjbAH2kVE/hqdefault.jpg" 
+" target="_blank"><img src="http://img.youtube.com/vi/qPJjbAH2kVE/maxresdefault.jpg" 
 alt="ID Servos HR-OS1" width="240" height="180" border="10" /></a>
 
 
