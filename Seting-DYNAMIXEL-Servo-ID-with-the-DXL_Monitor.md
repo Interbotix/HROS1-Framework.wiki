@@ -1,8 +1,8 @@
 The HR-OS1 Framework comes with a program 'dxl_monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the image below to see an video tutorial on how to ID servos using the DYNAMIXEL Monitor
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v= lf1aIORNOAw
-" target="_blank"><img src="http://img.youtube.com/vi/lf1aIORNOAw/0.jpg" 
-alt="ID Servos HR-OS1" width="240" height="180" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=lf1aIORNOAw
+" target="_blank"><img src="http://img.youtube.com/vi/lf1aIORNOAw/maxresdefault.jpg" 
+alt="ID Servos HR-OS1" style="width:100%;" /></a>
 
 
 Before you can use the DYNAMIXEL Monitor you'll need to have your electronics setup and have the HR-OS1 Framework downloaded and compiled. 
