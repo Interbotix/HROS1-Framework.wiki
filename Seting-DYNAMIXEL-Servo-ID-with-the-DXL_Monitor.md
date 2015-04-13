@@ -36,5 +36,7 @@ You should see a file called 'dxl_monitor'. You can start the program using the 
 `./dxl_monitor`
 
 You should now see a list of servos 1-20 as well as the ArbotiX pro (ID # 200). The ArbotiX pro should have an 'OK' message next to it while the other 20 servos have a 'fail' message. Now you can plug in your first servo. Once the servo is plugged in, issue a scan command to rescan the servo chain
-    scan
+
+`scan`
+
 Now you should see 'OK' next to servo #1. We do not need to do any special commands to set the ID for servo #1, but we will test it by sending a positional command. 
