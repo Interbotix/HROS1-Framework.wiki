@@ -94,24 +94,29 @@ The custom Raspberry Pi Image we use has all dependencies for the Framework pre-
 
 First we must update the copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
 
-1) Update the Git repo
-* Change directory to HROS1-Framework: `$ cd HROS1-Framework`
-* Update the repo
+First you will need to change directories into the Framework folder.
+
+`$ cd HROS1-Framework`
+
+Now issue a 'git pull' command to pull down all the changes from the main repository.
 
 `$ git pull`
 
+Once you've updated your repository, 
 
-### Build Framework Libraries & Projects
-
-1) [[Compiling]] Framework Libraries
-
-* The Makefile for the core library is found here:
+change directories to the core library folder
  
-`/HROS1-Framework/Linux/build`
+`$ cd Linux/build`
 
-* Change directory in Terminal to build folder: `$ cd ~/HROS1-Framework/Linux/build`
-* Compile core framework libraries: `$ sudo make all`
-* Ensure that no errors exit the compile process, and that the `darwin.a` library object has been created: `$ ls ~/HROS1-Framework/Linux/lib`
+Compile core framework libraries: 
+
+`$ sudo make all`
+
+* Ensure that no errors(warnings are OK)  and that the `darwin.a` library object has been created. Type the following command to list the contents of the lib folder 
+
+`$ ls ~/HROS1-Framework/Linux/lib`
+
+You should see 'darwin.a' as the only contents of the lib folder.
 
 
 Now you can move on to setting the IDs for your servos.
