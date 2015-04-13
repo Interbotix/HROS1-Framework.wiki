@@ -1,4 +1,4 @@
-The HR-OS1 Framework comes with a program 'dxl_Monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the video below to see an video tutorial on how to ID servos using the DYNAMIXEL MONITOR
+The HR-OS1 Framework comes with a program 'dxl_monitor' or DYNAMIXEL Monitor. This program is very useful for writing/reading data from the DYNAMIXEL servos and the ArbotiX Pro. In this article we'll show you how to use the DYNAMIXEL Monitor to set the servo IDs on your AX-12A servos. Click the image below to see an video tutorial on how to ID servos using the DYNAMIXEL Monitor
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v= lf1aIORNOAw
 " target="_blank"><img src="http://img.youtube.com/vi/lf1aIORNOAw/0.jpg" 
@@ -12,15 +12,15 @@ By default, all of the AX-12A servos come factory set to ID #1. For the robot to
 The DYNAMIXEL Monitor will allow us to set the servo ID and test the servo by writing to the servo's register table. The DYNAMIXEL register table stores data that controls the servo as well as data that the servo has collected from its sensors. A full list of the servo's register table can be found on the <a href="http://support.robotis.com/en/product/dynamixel/ax_series/dxl_ax_actuator.htm">AX-12A E-manual</a>. We will be focusing on register **3** the ID register and registers **30/31** the Goal Position Register.
 
 First, move to your home directory
-    cd ~
+`cd ~
 Now move into the DXL_Monitor directory
-    cd HROS1-Framework/Linux/project/dxl_monitor
+`cd HROS1-Framework/Linux/project/dxl_monitor
 If you have previously compiled the DYNAMIXEL Monitor and are recompiling it because of code changes, to a make clean operation to remove old files
-    make clean
+`make clean
 Now compile the files using the make all command
-    make all
+`make all
 Once you see the command prompt, issue the list command
-    ls
+`ls
 You should see a file called 'dxl_monitor'. You can start the program using the following command
     ./dxl_monitor
 
