@@ -64,12 +64,16 @@ To start the GUI type
 
 `startx`
 
-Once the GUI has initiated, go to the menu in the upper left corner. Go to 'Utilities' and open 'Internet Settings'. From here click 'Scan' to look for local networks. Find the network you want to connect to and double click it. You will be asked to enter your netowrk password in the 'PSK' field. Click 'OK' and select the network from the drop down menu. Once connected, you should see an IP address in the connection window. Make note of this address for later use. Now Go to the main menu , 'Internet' and 'Browser' to open a web browser. Go to a webpage to make sure you are connected to the internet. You can now shutdown the raspberry pi from the main menu. Power off your Raspberry Pi by unplugging the SMPS from the ArbotiX Pro. Unplug your keyboard, monitor, and mouse. You can now plug in your Bluetooth Dongle.
+Once the GUI has initiated, open the 'Menu' in the upper left corner. Go to 'Preferences' and open 'Wifi Configuration'. From here click 'Scan' to look for local networks. In the 'Scan Results' window you may need to click 'Scan' to re-scan for networks. Find the network you want to connect to and double click it. You will need to enter your password in the 'PSK' field. Click 'OK' and select the network from the 'Network' drop down menu. Click 'Connect' to connect to the network. Once connected, you should see an IP address in the connection window. Make note of this address for later use. Now go to `Menu -> Internet -> Web Browser` to open a web browser. Go to a webpage to make sure you are connected to the internet. You can now shutdown the raspberry pi from `Menu -> Shutdown`. Power off your Raspberry Pi by unplugging the SMPS from the ArbotiX Pro. Unplug your keyboard, monitor, and mouse. You can now plug in your Bluetooth Dongle.
 
 
 ##Install PuTTY (Windows Only)
 
 Windows users will need a program to open an SSH terminal to the Rapsberry Pi,=. PuTTY is a free program that will open a SSH Terminal terminal. You can download puTTy.ext <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">here</a>. You can now plug your power back in. Wait until the green light stops flickering (this means that the Raspberry Pi is done booting up).
+
+##Open a Serial Terminal (Windows)
+
+Open the Putty program. Enter in the IP address found in setup and click 'connect'. You may get a message askign you to add an 'RSA Fingerprint' to your system. Type 'Yes'. Once you are connected to the Raspberry Pi you will be asked for a password. Once you enter the system's password you will get the Rapsberry Pi Command Line prompt.
 
 
 ##Open a SSH Terminal (Mac/Linux)
@@ -84,10 +88,6 @@ Once you have a terminal you can connect to the Raspberry Pi by typing
 where '192.168.0.50' is the IP address you found in setup. You may get a message askign you to add an 'RSA Fingerprint' to your system. Type 'Yes'. Once you are connected to the Raspberry Pi you will be asked for a password. Once you enter the system's password you will get the Rapsberry Pi Command Line prompt.
 
 
-##Open a Serial Terminal (Windows)
-
-Open the Putty program. Enter in the IP address found in setup and click 'connect'. You may get a message askign you to add an 'RSA Fingerprint' to your system. Type 'Yes'. Once you are connected to the Raspberry Pi you will be asked for a password. Once you enter the system's password you will get the Rapsberry Pi Command Line prompt.
-
 ## Setup
 
 The custom Raspberry Pi Image we use has all dependencies for the Framework pre-installed. We will have noted on builing an image from scratch in a future article.
@@ -95,9 +95,7 @@ The custom Raspberry Pi Image we use has all dependencies for the Framework pre-
 First we must update the copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
 
 1) Update the Git repo
-
 * Change directory to HROS1-Framework: `$ cd HROS1-Framework`
-
 * Update the repo
 `$ git pull`
 
