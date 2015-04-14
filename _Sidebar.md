@@ -1,8 +1,6 @@
 ### [[Home]]
 
 **Guides & General Info**
-* [[Edison Quickstart Guide]]
-* [[RPi Quickstart Guide]]
 * [[Hardware Overview]]
 * [[3D Models]]
 * [[Troubleshooting]]
