@@ -6,7 +6,7 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 
 <ol>
 	<li><a href="http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide">Battery Care Instructions</a>
-	<li>Hardware Overview
+	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Hardware-Overview">Hardware Overview</a>
 	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - Intel Edison Vs Raspberry Pi</a>
 	<li>Electronics & Framework Setup
 		<ul>
