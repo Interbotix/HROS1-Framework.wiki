@@ -12,11 +12,15 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 	<li>Main Processor Choice - [[Raspberry Pi Vs Intel Edison]]
 	<li>Electronics & Framework Setup
 		<ul>
-			<li>[[HR OS1 Electronics and Framework Setup (Raspberry Pi)
-]]
+			<li>[[HR OS1 Electronics and Framework Setup (Raspberry Pi)]]
 			<li>[[HR OS1 Electronics and Framework Setup (Intel Edison)]]
 		</ul>
-	<li>[[Seting DYNAMIXEL Servo ID with the DXL_Monitor]]
+
+	<li>Set DYNAMIXEL servo IDs
+		<ul>
+			<li>[[Seting DYNAMIXEL Servo ID with the DXL_Monitor]] - Recommended Command Line Interface
+			<li><a href="https://www.youtube.com/watch?v=SCO_8nrldDE">Setting DYNAMIXEL Servo ID with RoboPlus / DYNAMIXEL Wizard</a> - Optional GUI interface (Windows Only)
+		</ul>
 	<li>Pair PS3 Controller to Intel Edison (Intel Edison Only)
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
 	<li>PS3 Demo
