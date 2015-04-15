@@ -1,3 +1,5 @@
+
+
 Welcome to the HROS1-Framework wiki! This Wiki is intended to give additional information about using this software framework with the [HR-OS1 Humanoid Research Robot](http://www.trossenrobotics.com/HR-OS1).
 
 HROS1-Framework, based on Darwin-OP framework, is a collaborative software project based on the open source Darwin-OP Framework, with the intent to continue development, implement an API to expose higher level functions of the framework, and develop additional features.
@@ -6,7 +8,7 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 
 <ol>
 	<li><a href="http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide">Battery Care Instructions</a>
-	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Hardware-Overview">Hardware Overview</a>
+	<li>[[Hardware Overview]]
 	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - Intel Edison Vs Raspberry Pi</a>
 	<li>Electronics & Framework Setup
 		<ul>
