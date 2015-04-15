@@ -9,13 +9,14 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 <ol>
 	<li><a href="http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide">Battery Care Instructions</a>
 	<li>[[Hardware Overview]]
-	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - Intel Edison Vs Raspberry Pi</a>
+	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - [[Raspberry Pi Vs Intel Edison
+]]</a>
 	<li>Electronics & Framework Setup
 		<ul>
-			<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/HR-OS1-Electronics-and-Framework-Setup-(Raspberry-Pi)">Raspberry Pi Setup</a>
-			<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/HR-OS1-Electronics-and-Framework-Setup-(Intel-Edison)">Intel Edison Setup</a>
+			<li>[[Raspberry Pi Vs Intel Edison]]
+			<li>[[HR OS1 Electronics and Framework Setup (Intel Edison)]]
 		</ul>
-	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Seting-DYNAMIXEL-Servo-ID-with-the-DXL_Monitor">Seting DYNAMIXEL Servo ID </a>
+	<li>[[Seting DYNAMIXEL Servo ID with the DXL_Monitor]]
 	<li>Pair PS3 Controller to Intel Edison (Intel Edison Only)
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
 	<li>PS3 Demo
