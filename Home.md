@@ -9,11 +9,11 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 <ol>
 	<li><a href="http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide">Battery Care Instructions</a>
 	<li>[[Hardware Overview]]
-	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/Raspberry-Pi-Vs-Intel-Edison">Main Processor Choice - [[Raspberry Pi Vs Intel Edison
-]]</a>
+	<li>Main Processor Choice - [[Raspberry Pi Vs Intel Edison]]
 	<li>Electronics & Framework Setup
 		<ul>
-			<li>[[Raspberry Pi Vs Intel Edison]]
+			<li>[[HR OS1 Electronics and Framework Setup (Raspberry Pi)
+]]
 			<li>[[HR OS1 Electronics and Framework Setup (Intel Edison)]]
 		</ul>
 	<li>[[Seting DYNAMIXEL Servo ID with the DXL_Monitor]]
