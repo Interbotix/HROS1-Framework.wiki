@@ -4,11 +4,19 @@
 
 This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. Please note, this is a very rough and unfinished demo mostly used for a few basic demonstrations.  Use this demo with extreme caution and read through all of the documentation before running it. It IS possible to damage the robot if you are not careful with the controls (ie: attempt walking while sitting). The next release will greatly simplify the control of the robot, and will include safety failsafes and a state-check to make sure improper actions cannot be triggered.
 
+This guide is intended for the Intel Edison, though the ps3_demo also functions on Raspbian so we will make notes where the minor changes are made between OS.
+
 # Getting Started
 
 ### Bluetooth & ps3_demo dependencies: 
 
+**Edison/Yocto:**
 We are currently using a Yocto build with Bluez4. Bluez5 has builtin SixAxis support but the bluetooth daemon interface has changed, and thus we will need to update a few things to bring code up to Bluez5+ support. 
+
+**RaspberryPi/Raspbian:**
+ps3_demo support is in testing. You will need the following libraries to run this project:
+
+`$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
 
 ### Pairing the SixAxis controller to your Robot
 
@@ -19,9 +27,11 @@ The SixAxis must first be paired to the robot prior to use. We use a simple prog
 3. sixpair will echo:
 `Current Bluetooth master: xx:xx:xx:xx:xx:xx`
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
-4. Disconnect the USB cable (NOte: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
+4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Note: The included sixpair folder should have a compiled copy ready to run on x86 32bit Yocto-Edison & RPi Debian builds, however if you need to compile it on another OS or have any issues with it, it can be re-compiled with: `$ gcc -o sixpair sixpair.c -lusb`
+Note: The included sixpair folder should have a compiled copy ready to run on Yocto-Edison. It can be re-compiled for Raspbian with: 
+
+`$ gcc -o sixpair sixpair.c -lusb`
 
 ### Compiling ps3_demo
 The Makefile for ps3_demo is found here: 
@@ -30,7 +40,7 @@ The Makefile for ps3_demo is found here:
 
 To compile ps3_demo: ` make all`
 
-### ps3_demo walkthrough NOTE: Written for HR-OS5
+### ps3_demo walkthrough NOTE: Written for Edison. Startup scripts in Raspbian will vary, soon to be updated.
 
 Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing.
 
@@ -58,6 +68,7 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 * Right Joystick - Walk forward/back/left/right
 
 ## Control Tips & Tricks 
+* If PS3 controller is not connecting, ensure it is charged and properly paired to your SBC. For troubleshooting/scripting, the basic premise of getting it to work is by killing the bluetooth daemon by issuing a `$ pkill/killall bluetoothd` command before starting the demo. If the demo is exited, kill the bluetoothd process once more before launching it. We will have more OS specific scripts in the near future.
 * The Robot should always be in a sitting/squatting position before starting demo. Demo will start and move robot into sitting position.
 * Once in the sitting position, Triangle will bring the robot to the Walk Ready/Standing position. DO NOT attempt any action or walking cycle toggle while in the sitting position, as it will cause robot to abruptly stand and become unstable. This will be fixed in the next release.
 * Once in Walk Ready the Left Joystick will control the Head movement of the robot. 
