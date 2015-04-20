@@ -1,1 +1,3 @@
+Currently, the HR-OS1 config.ini file is tuned for a bare endoskeleton configuration on low pile carpet. This walking configuration is still in development and will receive periodic updates along with other configurations for different floor surface types and robot configurations.
+
 [Robotis Documentation on walk_tuner](http://support.robotis.com/en/product/darwin-op/development/tools/walking_tuner.htm)
