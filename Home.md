@@ -25,7 +25,7 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
 	<li>[[ps3_demo]] PS3 Sixaxis controller demo, WIP/unstable
 	<li>[[rme]] Robot Motion Editor for robot animation and playback.
-	<li>[[node_server}} Node.js API Server
+	<li>[[node_server]] Node.js API Server
 
 </ol>
 
