@@ -17,8 +17,8 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 
 Click the image below to see a full video tutorial on how to setup the electronics and framework.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=uOeFCcyWWkY
-" target="_blank"><img src="http://img.youtube.com/vi/uOeFCcyWWkY/maxresdefault.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=kUVsp0hHzd4
+" target="_blank"><img src="http://img.youtube.com/vi/kUVsp0hHzd4/maxresdefault.jpg" 
 alt="ID Servos HR-OS1" style="width:100%;" /></a>
 
 
@@ -59,6 +59,16 @@ You should not get a terminal prompt where you can issue commands. If you want t
 `passwd`
 
 and follow the on screen directions.
+
+Now you must make a change to the overclock settings on the Raspberry Pi. Type
+
+`raspi-config`
+
+to start the Raspberry Pi Configuration tool. We've set most of the settings correctly for you, but you'll need to navigate to the 'Overlock' setting. Hit enter to go past the first prompt then choose
+
+`pi2`
+
+from the options. Hit enter again to get past the next prompt, then go to 'Finish' and hit 'OK' to restart your pi. Once restarted, login to your pi again.
 
 To start the GUI type
 
