@@ -23,9 +23,9 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 		</ul>
 	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/ps3_demo#pairing-the-sixaxis-controller-to-your-robot">Pair PS3 Controller to Intel Edison (Intel Edison Only)</a>
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
-	<li>PS3 Demo
-	<li>RME
-	<li>Node.js
+	<li>[[ps3_demo]] PS3 Sixaxis controller demo, WIP/unstable
+	<li>[[rme]] Robot Motion Editor for robot animation and playback.
+	<li>[[node_server}} Node.js API Server
 
 </ol>
 
