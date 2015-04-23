@@ -1,5 +1,10 @@
 rme (robot motion editor) is a customized version of the original Darwin-OP 'action_editor'
 
+### RME Getting Started
+
+Your robot should be in a sitting position prior to launching RME. 
+Always support/spot the robot while launching RME, playing an animation, or toggling servo torque. 
+
 ### RME Command List
 * **exit**               Exits the program.
 * **re**                 Refreshes the screen.
