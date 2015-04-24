@@ -75,6 +75,13 @@ Currently, the HR-OS1 config.ini file is tuned for a bare endoskeleton configura
 * i_gain=0		
 * d_gain=0
 
+### walk_tuner Commands
+
+* exit: Exits the program
+* re: Refreshes the screen
+* save: Saves any changes made
+* mon: Monitor gyro/acc sensor
+
 
 ### Additional Documentation and Reference
 [Robotis Documentation on walk_tuner](http://support.robotis.com/en/product/darwin-op/development/tools/walking_tuner.htm)
