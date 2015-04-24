@@ -20,16 +20,16 @@ ps3_demo support is in testing. You will need the following libraries to run thi
 
 ### Pairing the SixAxis controller to your Robot
 
-The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder.
+The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder. There is a precompiled version for the RPi as well as the Edison variants (sixpair_rpi or sixpair_edison respectively).
 
 1. Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
-2. Run sixpair `$ ./sixpair`
+2. Run sixpair `$ sudo ./sixpair_rpi` or `$ ./sixpair_edison`
 3. sixpair will echo:
 `Current Bluetooth master: xx:xx:xx:xx:xx:xx`
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
 4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Note: The included sixpair folder should have a compiled copy ready to run on Yocto-Edison. It can be re-compiled for Raspbian with: 
+Recompiling sixpair:
 
 `$ gcc -o sixpair sixpair.c -lusb`
 
