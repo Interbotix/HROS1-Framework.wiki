@@ -23,8 +23,8 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 * **g [index]**          Motion playback of STP[index].
 * **on/off**             Turn On/Off torque from ALL actuators.
 * **on/off [index1] [index2] ...**  
-*        ***[index1]-[index2] ...***  from one index to another
-*        ***ra la rl ll h ...*** right arm, left arm, right leg, left leg, head
+**        **[index1]-[index2] ...**  from one index to another
+**        **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
 * **w [index]**          Overwrites data from STP[index] with STP7.
 * **i**                  Inserts data from STP7 to STP0. Moves data from STP[x] to STP[x+1].
 * **i [index]**          Inserts data from STP7 to STP[index]. Moves data from STP[index] to STP[index+1].
