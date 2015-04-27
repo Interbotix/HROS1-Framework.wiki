@@ -11,18 +11,15 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 
 
 * **re**                 Refreshes the screen.
-
 * **list**               View list of pages.
 * **page [index]**       Move to page [index].
 * **b**                  Move to previous page.
 * **n**                  Move to next page.
-
 * **copy [index]**       Copy data from page [index].
 * **set [value]**        Sets value on cursor [value].
 * **time**               Change time base playing.
 * **speed**              Change speed base playing.
 * **name**               Name for current page or changes the name of current page.
-
 * **new**                Clears data of current page and initializes page.
 * **play**               Motion playback of current page.
 * **g [index]**          Motion playback of STP[index].
@@ -31,12 +28,10 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 * **i [index]**          Inserts data from STP7 to STP[index]. Moves data from STP[index] to STP[index+1].
 * **m [index] [index2]** Moves data from [index] to [index2] step.
 * **d [index]**          Deletes data from STP[index]. Pushes data from STP[index] to STP[index-1].
-
 * **on/off**             Turn On/Off torque from ALL actuators.
 * **on/off [index1] [index2] ...**  
 *        **[index1]-[index2] ...**  from one index to another
 *        **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
-
 * **save**               Saves changes.
 * **exit**               Exits the program.
 
