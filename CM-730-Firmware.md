@@ -18,8 +18,8 @@ The Arbotix-Pro has a 10-pin Cortex Debug connector. We are currently using a cu
 
 ###Additional Reference & Documentation
 
-http://infocenter.arm.com/help/topic/com.arm.doc.faqs/attached/13634/cortex_debug_connectors.pdf
+[Cortex Debug Connector Spec](http://infocenter.arm.com/help/topic/com.arm.doc.faqs/attached/13634/cortex_debug_connectors.pdf)
 
-http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168#
+[ST-Link/V2 JTAG Debug/Programmer](http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168#)
 
 
