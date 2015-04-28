@@ -29,8 +29,8 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 * **play**               Motion playback of current page.
 * **on/off**             Turn On/Off torque from ALL actuators.
 * **on/off [index1] [index2] ...**  
-** **[index1]-[index2] ...**  from one index to another
-** **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
+*  **[index1]-[index2] ...**  from one index to another
+*  **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
 
 ####Step Level Commands
 
