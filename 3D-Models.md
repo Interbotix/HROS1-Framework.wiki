@@ -1,3 +1,5 @@
+![](http://i.imgur.com/dwKK9IB.jpg)
+
 ### Github 3D Model Repo
 * [HR-OS1 3D Models](https://github.com/Interbotix/HROS1-3D-Models)
 
