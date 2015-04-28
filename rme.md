@@ -29,8 +29,8 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 * **play**               Motion playback of current page.
 * **on/off**             Turn On/Off torque from ALL actuators.
 * **on/off [index1] [index2] ...**  
-*  **[index1]-[index2] ...**  from one index to another
-*  **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
+  * **[index1]-[index2] ...**  from one index to another
+  * **ra la rl ll h ...** right arm, left arm, right leg, left leg, head
 
 ####Step Level Commands
 
@@ -46,7 +46,3 @@ Always support/spot the robot while launching RME, playing an animation, or togg
 
 ### Additional Documentation and Reference
 [Robotis documentation on action_editor](http://support.robotis.com/en/product/darwin-op/development/tools/action_editor.htm)
-
-  * A corollary that does not need to be ordered.
-    * This is indented four spaces, because it's two spaces further than the item above.
-    * You might want to consider making a new list.
