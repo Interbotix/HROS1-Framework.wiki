@@ -5,3 +5,4 @@
 
 ### SketchFab 3D Model Viewer
 * [HR-OS1 Humanoid Robot - Endoskeleton Only](https://skfb.ly/CKso)
+* [HR-OS1 Humanoid Robot - Orion Model](https://skfb.ly/DZHw)
