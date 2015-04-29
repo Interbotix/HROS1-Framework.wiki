@@ -15,7 +15,7 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 	<li>1 x HDMI Monitor
 </ul>
 
-Click the image below to see a full video tutorial on how to setup the electronics and framework.
+Click the image below to see a full <a href="https://www.youtube.com/watch?v=dQPp2UbDETo">video tutorial</a> on how to setup the electronics and framework.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=dQPp2UbDETo
 " target="_blank"><img src="http://img.youtube.com/vi/dQPp2UbDETo/maxresdefault.jpg" 
