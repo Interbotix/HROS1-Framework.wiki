@@ -5,8 +5,15 @@ rme (robot motion editor) is a customized version of the original Darwin-OP 'act
 Your robot should be in a sitting position prior to launching RME. 
 Always support/spot the robot while launching RME, playing an animation, or toggling servo torque. 
 
-### RME Command List
+### RME Video Tutorial
 
+Click the image below to see a full <a href="https://www.youtube.com/watch?v=27Ds6_0GebI">video tutorial</a> on how to setup the electronics and framework.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=27Ds6_0GebI
+" target="_blank"><img src="http://img.youtube.com/vi/27Ds6_0GebI/maxresdefault.jpg" 
+alt="ID Servos HR-OS1" style="width:100%;" /></a>
+
+### RME Command List
 
 ####General Commands
 
