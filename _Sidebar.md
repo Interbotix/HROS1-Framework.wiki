@@ -20,6 +20,7 @@
 **Edison Yocto Build & Notes**
 * [[Flashing Edison Image]]
 * [[Compiling]]
+* [[Edison Yocto Build Notes]]
 
 **Raspberry Pi Build & Notes**
 * [[Flashing Raspian Image]]
