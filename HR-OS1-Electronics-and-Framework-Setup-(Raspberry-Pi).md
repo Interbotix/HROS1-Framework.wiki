@@ -17,8 +17,8 @@ This article will show you how to set up setup the electronics for your HR-OS1 u
 
 Click the image below to see a full video tutorial on how to setup the electronics and framework.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=kUVsp0hHzd4
-" target="_blank"><img src="http://img.youtube.com/vi/kUVsp0hHzd4/maxresdefault.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=dQPp2UbDETo
+" target="_blank"><img src="http://img.youtube.com/vi/dQPp2UbDETo/maxresdefault.jpg" 
 alt="ID Servos HR-OS1" style="width:100%;" /></a>
 
 
@@ -44,7 +44,7 @@ The power jumpers on the ArbotiX Pro are located next to the power regulators. P
 
 ##Setup the Rapsberry Pi
 
-Plug in your keyboard, mouse and monitor into your Raspberry Pi. Also plug in your Wifi dongle. You do not need to plug in your bluetooth dongle at this time.  Now you can power on your system. Plug your 12v SMPS into a wall outlet. The green light on the SMPS should turn on. When you plug in the SMPS barrel jack into the female connector on the ArbotiX Pro, you should see LED lights on the ArbotiX Pro (3 lights that flash on power up and 4 solid LEDs)  and the Raspberry Pi (1 solid red LED and a flickering green LED). If you do not see these LEDs, unplug power immediately and check your wiring.
+Plug in your keyboard, mouse and monitor into your Raspberry Pi. Also plug in your Wifi dongle. You do not need to plug in your bluetooth dongle at this time.  Now you can power on your system. Plug your 12v SMPS into a wall outlet. The green light on the SMPS should turn on. When you plug in the SMPS barrel jack into the female connector on the ArbotiX Pro, you should see LED lights on the ArbotiX Pro (3 lights that flash on power up and 2 solid LEDs)  and the Raspberry Pi (1 solid red LED and a flickering green LED). If you do not see these LEDs, unplug power immediately and check your wiring.
 
 On your screen you should see scrolling text, and eventually see a login prompt. The default username is
 
