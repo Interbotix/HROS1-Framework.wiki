@@ -30,4 +30,4 @@
 * [[Pinout & Features]]
 * [[CM-730 Register Table]]
 * [[HR-OS1 Firmware]]
-* [[Arbotix-Pro Eagle Files]]
+* [[Eagle CAD Files]]
