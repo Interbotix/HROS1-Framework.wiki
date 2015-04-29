@@ -2,6 +2,8 @@
 
 Welcome to the HROS1-Framework wiki! This Wiki is intended to give additional information about using this software framework with the [HR-OS1 Humanoid Research Robot](http://www.trossenrobotics.com/HR-OS1).
 
+![](http://i.imgur.com/69LY6Km.jpg)
+
 HROS1-Framework, based on Darwin-OP framework, is a collaborative software project based on the open source Darwin-OP Framework, with the intent to continue development, implement an API to expose higher level functions of the framework, and develop additional features.
 
 To setup your HR-OS1 kit, check out each link in the following list. Make sure to follow the links sequentially, as each step relies on previous steps.
