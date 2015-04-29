@@ -4,7 +4,7 @@ Currently we are using a modified CM-730 firmware developed by Farrell Robotics 
 
 The Github repo for the  Arbotix-Pro firmware is found here: 
 
-https://github.com/Interbotix/ArbotixPro-Firmware.git
+https://github.com/Interbotix/ArbotixPro.git
 
 ###Programming the Arbotix-Pro
 
