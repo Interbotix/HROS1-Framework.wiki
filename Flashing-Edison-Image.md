@@ -1,4 +1,8 @@
-## Flash Edison Image - Ubuntu Host Machine
+### Edison HROS1 Image w/ Bluez4
+
+* [Edison Image](http://sourceforge.net/projects/hros1raspberrypiimage/files/Intel%20Edison)
+
+### Flash Edison Image - Ubuntu Host Machine
 
 Prereqs: 
 `$ apt-get install screen dfu-util`
