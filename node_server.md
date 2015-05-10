@@ -59,8 +59,8 @@ To launch the minimized node_server app.js program:
 
 Make sure the node server is running properly:
 
-* Go to http://\<ipaddress>\:<port\#>
-        * You should see various action "pages"
+* Type `http://<ipaddress>:<port#>` in the URL box
+	*  You should see various action "pages" buttons
 
 ### Android App 'Hello World' walkthrough
 
