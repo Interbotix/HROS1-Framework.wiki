@@ -55,7 +55,14 @@ To launch the minimized node_server app.js program:
 *  HR-OS1 Humanoid Robot
 	*  Use init.d to start node server
 
-### node_server & Android App 'Hello World' walkthrough
+### node_server test
+
+Make sure the node server is running properly:
+
+* Go to http://\<ipaddress>\:<port\#>
+** You should see various action "pages"
+
+### Android App 'Hello World' walkthrough
 
 
 # References
