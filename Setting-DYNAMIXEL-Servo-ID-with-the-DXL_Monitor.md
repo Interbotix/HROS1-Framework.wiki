@@ -13,6 +13,7 @@ The DYNAMIXEL Monitor will allow us to set the servo ID and test the servo by wr
 
 A Note on register values: Some values like ID only need one byte(0-255), so they only take up one register. Other values like Goal Position need a larger range of values (0-1023), so they take up two registers, a low-byte and a high-byte that are combined into a single value. If the value you enter into the DYNAMIXEL Monitor is more than a single byte can hold (255) then the program will automatically split the value into 2 bytes and send them to the appropriate registers. 
 
+A note to Intel Edison users : you will not need to append 'sudo' to the following commands.
 
 First, move to your home directory
 
@@ -24,11 +25,11 @@ Now move into the DXL_Monitor directory
 
 If you have previously compiled the DYNAMIXEL Monitor and are recompiling it because of code changes, to a make clean operation to remove old files
 
-`make clean`
+`sudo make clean`
 
 Now compile the files using the make all command
 
-`make all`
+`sudo make all`
 
 Once you see the command prompt, issue the list command
 
@@ -36,7 +37,7 @@ Once you see the command prompt, issue the list command
 
 You should see a file called 'dxl_monitor'. You can start the program using the following command
 
-`./dxl_monitor`
+`sudo ./dxl_monitor`
 
 You should now see a list of servos 1-20 as well as the ArbotiX pro (ID # 200). The ArbotiX pro should have an 'OK' message next to it while the other 20 servos have a 'fail' message. At any time you can type
 
