@@ -22,8 +22,7 @@ If all of these conditions are met, check /dev/ for the correct comm port assign
 
 **A)** Try the following as a fix, this will be corrected in the next Edison image release.
 
-`
-$echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf
+`$echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf
 $opkg update
 $opkg install libmraa0 
 $vi /etc/opkg/base-feeds.conf 
