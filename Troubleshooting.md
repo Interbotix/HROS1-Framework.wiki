@@ -24,12 +24,6 @@ If all of these conditions are met, check /dev/ for the correct comm port assign
 
 Run the following in terminal:
 
-` $ echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf`
-
-` $ opkg update`
-
-` $ opkg install libmraa0 `
-
 ` $ nano /etc/opkg/base-feeds.conf `
 
 Put the following into the base-feeds.conf file you just created:
@@ -49,3 +43,13 @@ Then run:
 ` $ opkg install libusb-0.1-4`
 
 **Reference:**[edison-package-repo-configuration-instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
+
+### Q) Missing mraa0 libraries, and/or add external repo for opkg:
+
+**A)**
+
+` $ echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf`
+
+` $ opkg update`
+
+` $ opkg install libmraa0 `
