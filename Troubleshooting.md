@@ -53,3 +53,7 @@ Then run:
 ` $ opkg update`
 
 ` $ opkg install libmraa0 `
+
+Try compiling sixpair again with this command:
+
+` $ gcc -o sixpair sixpair.c -lusb`
