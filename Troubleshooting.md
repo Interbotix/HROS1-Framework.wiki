@@ -24,7 +24,7 @@ If all of these conditions are met, check /dev/ for the correct comm port assign
 
 Run the following in terminal:
 
-` $ nano /etc/opkg/base-feeds.conf `
+` $ vi /etc/opkg/base-feeds.conf `
 
 Put the following into the base-feeds.conf file you just created:
 
