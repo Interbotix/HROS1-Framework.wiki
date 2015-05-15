@@ -29,7 +29,7 @@ The SixAxis must first be paired to the robot prior to use. We use a simple prog
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
 4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Recompiling sixpair:
+Recompiling sixpair (SEE FAQ & TROUBLESHOOTING FOR KNOWN EDISON BUG):
 
 `$ gcc -o sixpair sixpair.c -lusb`
 
@@ -40,9 +40,11 @@ The Makefile for ps3_demo is found here:
 
 To compile ps3_demo: ` make all`
 
-### ps3_demo walkthrough NOTE: Written for Edison. Startup scripts in Raspbian will vary, soon to be updated.
+### ps3_demo walkthrough 
 
-Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing.
+Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing. For Intel Edison based robots, you will need to issue the following command to enable bluetooth prior to starting:
+
+`$ rfkill unblock bluetooth`
 
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
 2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect.
