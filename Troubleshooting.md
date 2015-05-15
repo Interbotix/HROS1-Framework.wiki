@@ -42,6 +42,12 @@ Then run:
 
 ` $ opkg install libusb-0.1-4`
 
+` $ opkg install libusb-0.1-dev`
+
+Try compiling sixpair again with this command:
+
+` $ gcc -o sixpair sixpair.c -lusb`
+
 **Reference:**[edison-package-repo-configuration-instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
 
 ### Q) Missing mraa0 libraries, and/or add external repo for opkg:
@@ -54,6 +60,3 @@ Then run:
 
 ` $ opkg install libmraa0 `
 
-Try compiling sixpair again with this command:
-
-` $ gcc -o sixpair sixpair.c -lusb`
