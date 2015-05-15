@@ -22,15 +22,30 @@ If all of these conditions are met, check /dev/ for the correct comm port assign
 
 **A)** Try the following as a fix, this will be corrected in the next Edison image release.
 
-` $echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf`
-` $opkg update`
-` $opkg install libmraa0 `
-` $vi /etc/opkg/base-feeds.conf `
+Run the following in terminal:
 
- Copied into this file:
+` $ echo "src mraa-upm http://iotdk.intel.com/repos/1.1/intelgalactic" > /etc/opkg/mraa-upm.conf`
+
+` $ opkg update`
+
+` $ opkg install libmraa0 `
+
+` $ nano /etc/opkg/base-feeds.conf `
+
+Put the following into the base-feeds.conf file you just created:
+
 ` src/gz all http://repo.opkg.net/edison/repo/all`
+
 ` src/gz edison http://repo.opkg.net/edison/repo/edison`
+
 ` src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32`
-` $opkg update`
-` $opkg list libusb*`
-` $opkg install libusb-0.1-4`
+
+Then run:
+
+` $ opkg update`
+
+` $ opkg list libusb*`
+
+` $ opkg install libusb-0.1-4`
+
+**Reference:**[edison-package-repo-configuration-instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
