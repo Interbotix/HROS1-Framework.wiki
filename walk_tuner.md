@@ -2,7 +2,9 @@
 
 walk_tuner is an application used to tune parameter's of the walking gait used by the robot. The robot's various walking gait parameters can be adjusted while the robot is walking, and the settings can be saved to the config.ini file, found here: [/HROS1-Framework/Data/config.ini](https://github.com/Interbotix/HROS1-Framework/blob/master/Data/config.ini)
 
-Currently, the HR-OS1 config.ini file is tuned for a bare endoskeleton configuration on low pile carpet. This walking configuration is still in development and will receive periodic updates along with other configurations for different floor surface types and robot configurations.
+Currently, the HR-OS1 config.ini file is tuned for a bare endoskeleton configuration on low pile carpet. This walking configuration is still in development and will receive periodic updates along with other configurations for different floor surface types and robot configurations. 
+
+**You must support the robot when launching walk_tuner, it will attempt to stand via Walking alone without first going to a slower Action animation, this will be fixed soon**
 
 
 ### walk_tuner Modifiable Parameter List
