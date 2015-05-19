@@ -29,7 +29,7 @@ The SixAxis must first be paired to the robot prior to use. We use a simple prog
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
 4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Recompiling sixpair (SEE FAQ & TROUBLESHOOTING FOR KNOWN EDISON BUG):
+Recompiling sixpair (SEE [FAQ & TROUBLESHOOTING] (https://github.com/Interbotix/HROS1-Framework/wiki/Troubleshooting) FOR KNOWN EDISON BUG):
 
 `$ gcc -o sixpair sixpair.c -lusb`
 
