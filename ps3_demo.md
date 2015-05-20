@@ -13,6 +13,8 @@ This guide is intended for the Intel Edison, though the ps3_demo also functions 
 **Edison/Yocto:**
 We are currently using a Yocto build with Bluez4. Bluez5 has builtin SixAxis support but the bluetooth daemon interface has changed, and thus we will need to update a few things to bring code up to Bluez5+ support. 
 
+If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. You will need to remove Bluez5 and reinstall Bluez4-dev.
+
 **RaspberryPi/Raspbian:**
 ps3_demo support is in testing. You will need the following libraries to run this project:
 
@@ -20,7 +22,7 @@ ps3_demo support is in testing. You will need the following libraries to run thi
 
 ### Pairing the SixAxis controller to your Robot
 
-The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder. There is a precompiled version for the RPi as well as the Edison variants (sixpair_rpi or sixpair_edison respectively).
+The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder. There is a pre-compiled version for the RPi as well as the Edison variants (sixpair_rpi or sixpair_edison respectively). Known issue: 
 
 1. Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
 2. Run sixpair `$ sudo ./sixpair_rpi` or `$ ./sixpair_edison`
@@ -29,7 +31,7 @@ The SixAxis must first be paired to the robot prior to use. We use a simple prog
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
 4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Recompiling sixpair (SEE [FAQ & TROUBLESHOOTING] (https://github.com/Interbotix/HROS1-Framework/wiki/Troubleshooting) FOR KNOWN EDISON BUG):
+Recompiling sixpair (SEE [FAQ & TROUBLESHOOTING] (https://github.com/Interbotix/HROS1-Framework/wiki/Troubleshooting) FOR KNOWN EDISON BUG. Build is missing libusb for sixpair in current Yocto-Edison image.):
 
 `$ gcc -o sixpair sixpair.c -lusb`
 
@@ -47,8 +49,8 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 `$ rfkill unblock bluetooth`
 
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
-2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect.
-3. To start the demo, execute the start_ps3_demo script. `& sudo ./start_ps3_demo` This will move the robot into the sitting position and await for a connection with the Sixaxis before continuing.
+2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect. Ensure your Arbotix-Pro subcontroller has been reconnected to your Edison/RPi if it was disconnected for pairing.
+3. To start the demo, execute the corresponding startup script. `$ ./start_edison` or `$ sudo ./start_rpi` This will move the robot into the sitting position and await for a connection with the Sixaxis controller before continuing.
 4. Press the PS button on the Sixaxis controller. All 4 LEDs should blink rapidly until connection is made to the robot. Upon connection the Sixaxis will vibrate once and then assign a single LED to indicate channel. Press the PS button again to toggle standby mode, when in standby the robot will not respond to commands and all 4 LEDs will sequentially light up indicating standby. DO NOT set down the controller before putting it into standby mode.
 5. From the robot's sitting position, press Triangle to move the robot into Walk Ready.
 6. Once in Walk Ready position, use the Left Joystick to test head movement. If the head is colliding with any of the frame or 3D shell components, you may need to adjust the CW/CCW Angle limits of the head servos using the [[dxl_monitor]] utility.
@@ -70,7 +72,7 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 * Right Joystick - Walk forward/back/left/right
 
 ## Control Tips & Tricks 
-* If PS3 controller is not connecting, ensure it is charged and properly paired to your SBC. For troubleshooting/scripting, the basic premise of getting it to work is by killing the bluetooth daemon by issuing a `$ pkill/killall bluetoothd` command before starting the demo. If the demo is exited, kill the bluetoothd process once more before launching it. We will have more OS specific scripts in the near future.
+* If PS3 controller is not connecting, ensure it is charged and properly paired to your SBC. For troubleshooting/scripting, the basic premise of getting it to work is by killing the bluetooth daemon by issuing a `$ pkill/killall bluetoothd` command before starting the demo. 
 * The Robot should always be in a sitting/squatting position before starting demo. Demo will start and move robot into sitting position.
 * Once in the sitting position, Triangle will bring the robot to the Walk Ready/Standing position. DO NOT attempt any action or walking cycle toggle while in the sitting position, as it will cause robot to abruptly stand and become unstable. This will be fixed in the next release.
 * Once in Walk Ready the Left Joystick will control the Head movement of the robot. 
