@@ -2,7 +2,9 @@
 
 **Node.js API Server for HR-OSX Humanoid Robots**
 
-* [node_server project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/node_server)
+* [node_server project](https://github.com/Interbotix/HROS1-Framework/tree/master/Linux/project/node_server)
+
+You must build the api_wrapper.so prior to running the node_server project, see node_server README.
 
 This project allows the use of a Node.js API Server. This node_server project connects to the HR-OSX-Framework libraries via Linux/build/api_wrapper/api_wrapper.so The api_wrapper.so has basic high-level functions of the robot exposed to the node_server API, allowing users to send high-level commands such as "walk on/off, walk forward/back X speed, Turn left/right Y degree/sec, play action page X, etc"
 
