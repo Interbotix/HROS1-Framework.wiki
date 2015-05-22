@@ -44,7 +44,9 @@ To compile ps3_demo: ` make all`
 
 ### ps3_demo walkthrough 
 
-Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing. For Intel Edison based robots, you will need to issue the following command to enable bluetooth prior to starting:
+Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing. 
+
+_For Intel Edison based robots, you will need to issue the following command to enable bluetooth prior to starting:_
 
 `$ rfkill unblock bluetooth`
 
