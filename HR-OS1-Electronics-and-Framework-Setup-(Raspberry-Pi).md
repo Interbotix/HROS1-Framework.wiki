@@ -52,7 +52,7 @@ On your screen you should see scrolling text, and eventually see a login prompt.
 
 and the defualt password is
 
-`rapsberry`
+`raspberry`
 
 You should not get a terminal prompt where you can issue commands. If you want to change your default password, issue the command
 
