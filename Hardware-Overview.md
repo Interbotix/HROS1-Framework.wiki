@@ -17,6 +17,7 @@
 
 
 ### Subcontroller
+* [Arbotix Pro Github Repo](https://github.com/Interbotix/ArbotixPro}
 * The Subcontroller handles power management & Communication with the Dynamixels, I/O breakouts, serial communications, and contains the robot's IMU (Intertial Measurement Unit) for balance. 
 * Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
 * The Subcontroller interfaces with the HR-OS1 Framework using the [CM730 Library](https://github.com/Interbotix/HROS1-Framework/blob/master/Framework/src/CM730.cpp) within the Framework folder, and the [LinuxCM730](https://github.com/Interbotix/HROS1-Framework/blob/master/Linux/build/LinuxCM730.cpp) Library to handle OS-specific functions.
