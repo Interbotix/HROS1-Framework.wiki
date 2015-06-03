@@ -6,6 +6,8 @@
 
 You must build the api_wrapper.so prior to running the node_server project, see [api_wrapper README](https://github.com/Interbotix/HROS1-Framework/tree/master/Linux/project/node_server/api_wrapper).
 
+**This project does NOT work without a bit of code modification and page remapping, as it needs updating to bring it up to sync with the motion page changes we made among other things. Expect an update VERY soon, for now the code is provided for reference.**
+
 This project allows the use of a Node.js API Server. This node_server project connects to the HR-OSX-Framework libraries via Linux/build/api_wrapper/api_wrapper.so The api_wrapper.so has basic high-level functions of the robot exposed to the node_server API, allowing users to send high-level commands such as "walk on/off, walk forward/back X speed, Turn left/right Y degree/sec, play action page X, etc"
 
 It uses a socket server connection over IP to communicate with a Hello World app on a remote device (Android Tablet, etc). 
