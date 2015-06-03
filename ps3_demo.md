@@ -13,7 +13,8 @@ This guide is intended for the Intel Edison, though the ps3_demo also functions 
 **Edison/Yocto:**
 We are currently using a Yocto build with Bluez4. Bluez5 has builtin SixAxis support but the bluetooth daemon interface has changed, and thus we will need to update a few things to bring code up to Bluez5+ support. 
 
-If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. You will need to remove Bluez5 and reinstall Bluez4-dev.
+If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. If your Edison is running Bluez5, simply replace the 'killall bluetoothd' command with 'hciconfig hci0 up' which toggles the stack in the same way. 
+
 
 **RaspberryPi/Raspbian:**
 ps3_demo support is in testing. You will need the following libraries to run this project:
