@@ -48,6 +48,11 @@ Try compiling sixpair again with this command:
 
 ` $ gcc -o sixpair sixpair.c -lusb`
 
+Before running sixpair, you may need to use the command
+
+` $ rfkill unblock bluetooth`
+
+
 **Reference:**[edison-package-repo-configuration-instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
 
 ### Q) Missing mraa0 libraries, and/or add external repo for opkg:
