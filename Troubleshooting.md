@@ -55,6 +55,18 @@ Before running sixpair, you may need to use the command
 
 **Reference:**[edison-package-repo-configuration-instructions](http://alextgalileo.altervista.org/edison-package-repo-configuration-instructions.html)
 
+### Cannot find Arbotix-Pro or Running sixpair yields: usb_get_busses: No such file or directory
+
+Edison specific.
+
+` $ lsusb
+
+If the terminal responds with:
+
+` $ unable to initialize libusb: -99
+
+Check USB Micro OTG cable adapter for connectivity, reboot and check again if necessary.
+
 ### Q) Missing mraa0 libraries, and/or add external repo for opkg:
 
 **A)**
