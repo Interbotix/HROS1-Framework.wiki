@@ -333,6 +333,9 @@ Unplug and sticker servo # 20
 
 
 
+`ls /dev/ttyUSB0`
+
+
 
 
 
