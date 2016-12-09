@@ -163,3 +163,4 @@ If you add the Edison community repos and run `$ opkg update` it may overwrite y
 
 ### References
 * <https://help.ubuntu.com/community/Sixaxis>
+* <https://www.piborg.org/rpi-ps3-help>
