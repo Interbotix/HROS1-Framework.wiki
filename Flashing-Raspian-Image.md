@@ -3,7 +3,7 @@
 
 ***Writing the image to an SD Card***
 
-*[Windows SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
-*[Mac OS SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
-*[Linux SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
+* [Windows SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
+* [Mac OS SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+* [Linux SD Flashing Guide](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 
