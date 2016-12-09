@@ -4,19 +4,15 @@
 
 This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. 
 
-We are now using the RPI3 as the default standard SBC for the HR-OS1 Robot, so Edison based documentation will be EOL'd as legacy documentation. 
-
 # Getting Started
 
 ### Bluetooth & ps3_demo dependencies: 
 
 **RaspberryPi/Raspbian:**
-ps3_demo support is fully functional on the latest HR-OS1 raspbian image & Framework. You only need to install the Framework, pair your PS3 Controller
+ps3_demo support is fully functional on the latest HR-OS1 raspbian image & Framework. You only need to install the Framework, follow the steps below to pair your controller, and launch the demo. 
 
 **Edison/Yocto (LEGACY):**
 We are currently using a Yocto build with Bluez4. BlueZ5 is supported as of the latest update to the Framework.
-
-If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. If your Edison is running Bluez5, edit the start_edison script and replace the 'killall bluetoothd' command with 'hciconfig hci0 up' which toggles the stack in the same way. 
 
 ### Pairing the SixAxis controller to your Robot
 
@@ -160,6 +156,10 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 ### Recompiling sixpair:
 
 `$ gcc -o sixpair sixpair.c -lusb`
+
+### Legacy Edison Notes:
+
+If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. If your Edison is running Bluez5, edit the start_edison script and replace the 'killall bluetoothd' command with 'hciconfig hci0 up' which toggles the stack in the same way. 
 
 ### References
 * <https://help.ubuntu.com/community/Sixaxis>
