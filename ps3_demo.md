@@ -2,18 +2,16 @@
 
 * [ps3_demo project](https://github.com/Interbotix/HROS1-Framework/tree/master/Linux/project/ps3_demo)
 
-This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. Please note, this is a very rough and unfinished demo mostly used for a few basic demonstrations.  Use this demo with extreme caution and read through all of the documentation before running it. It IS possible to damage the robot if you are not careful with the controls (ie: attempt walking while sitting). The next release will greatly simplify the control of the robot, and will include safety failsafes and a state-check to make sure improper actions cannot be triggered.
+This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. 
 
-This guide is intended for the Intel Edison, though the ps3_demo also functions on Raspbian so we will make notes where the minor changes are made between OS.
+We are now using the RPI3 as the default standard SBC for the HR-OS1 Robot, so Edison based documentation will be EOL'd as legacy documentation. 
 
 # Getting Started
 
 ### Bluetooth & ps3_demo dependencies: 
 
 **RaspberryPi/Raspbian:**
-ps3_demo support is in testing. You will need the following libraries to run this project:
-
-`$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
+ps3_demo support is fully functional on the latest HR-OS1 raspbian image & Framework. You only need to install the Framework, pair your PS3 Controller
 
 **Edison/Yocto (LEGACY):**
 We are currently using a Yocto build with Bluez4. BlueZ5 is supported as of the latest update to the Framework.
@@ -27,31 +25,95 @@ The SixAxis must first be paired to the robot prior to use. We use a simple prog
 
 **LEGACY -** Edison only, turn on bluetooth: `$ rfkill unblock bluetooth`
 
-1. Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
-2. Run sixpair `$ sudo ./sixpair_rpi` or `$ ./sixpair_edison`
-3. sixpair will echo:
+*  Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
+*  Run sixpair: 
+
+`$ sudo ./sixpair_rpi` or `$ ./sixpair_edison`
+
+*  sixpair will echo:
+
 `Current Bluetooth master: xx:xx:xx:xx:xx:xx`
+
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
-4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Recompiling sixpair:
+*  Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
+*  Run the following commands to finalize pairing as a trusted device on Bluez5/RPI:
 
-`$ gcc -o sixpair sixpair.c -lusb`
+`sudo bluetoothctl`
+
+`discoverable on`
+
+`agent on`
+
+* You can now press the PS Button on the PS3 controller, you will see the PS3 device connectivity toggling in the bluetoothctl terminal output. You will need to make note of the Sixaxis' MAC Address, copy paste it for use in the next step.
+
+Example:
+
+`[NEW] Device 38:C0:96:5C:C6:60 38-C0-96-5C-C6-60`
+
+`[CHG] Device 38:C0:96:5C:C6:60 Connected: no`
+
+`[DEL] Device 38:C0:96:5C:C6:60 38-C0-96-5C-C6-60`
+
+You will need to make a note of the your unique MAC address displayed, it is the sequence with ':' symbols.
+
+In this example it is 38:C0:96:5C:C6:60.
+
+With this we can attempt to make contact with the controller. We need to use the connect command with the MAC address shown, in our example:
+
+* Enter the bluetoothctl 'connect' command to initialize connection:
+
+`connect 38:C0:96:5C:C6:60`
+
+You are trying to get the Bluetooth to try a connection and get a UUID number.
+This may take several attempts, you can repeat the command using ↑ then ENTER.
+When it works you should see something like this:
+
+'Attempting to connect to 38:C0:96:5C:C6:60`
+
+`[CHG] Device 38:C0:96:5C:C6:60 Modalias: usb:v054Cp0268d0100`
+
+`[CHG] Device 38:C0:96:5C:C6:60 UUIDs:`
+
+`        00001124-0000-1000-8000-00805f9b34fb`
+
+`        00001200-0000-1000-8000-00805f9b34fb`
+
+`Failed to connect: org.bluez.Error.Failed'`
+ 
+If the controller stops trying to connect press the PS button again before using the connect command again.
+Once we have seen the UUID values we can use the trust command to allow the controller to connect on its own.
+
+* Use the trust command with the MAC address from earlier, in our example:
+
+`trust 38:C0:96:5C:C6:60`
+
+If everything went well you should see something like:
+
+`[CHG] Device 38:C0:96:5C:C6:60 Trusted: yes`
+
+`Changing 38:C0:96:5C:C6:60 trust succeeded`
+
+* Finally exit the Bluetooth configuration tool and restart the Raspberry Pi.
+
+`quit`
+
+`sudo reboot`
+
+When the RPI finishes rebooting, you should be able to press the PS button on your Sixaxis controller and see all 4 LEDs flash before a single one will stay lit, indicating a connection to the RPI. At this point you should be able to compile ps3_demo and run it using the Sixaxis controller.
 
 ### Compiling ps3_demo
 The Makefile for ps3_demo is found here: 
 
 `HROS1-Framework/Linux/project/ps3_demo` 
 
-To compile ps3_demo: ` make all`
+To compile ps3_demo: 
+
+` make`
 
 ### ps3_demo walkthrough 
 
 Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing. 
-
-_For Intel Edison based robots, you will need to issue the following command to enable bluetooth prior to starting:_
-
-`$ rfkill unblock bluetooth`
 
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
 2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect. Ensure your Arbotix-Pro subcontroller has been reconnected to your Edison/RPi if it was disconnected for pairing.
@@ -87,6 +149,11 @@ _For Intel Edison based robots, you will need to issue the following command to 
 * To walk the robot, press Triangle to go to Walk Ready, and then press 'D-Pad Up' to turn the Walking Cycle On. 'D-Pad Down' will turn Walking Cycle Off. When Walking Cycle is On, the Left Joystick will control the movement of the robot- forward, backward, turn left, and turn right. 
 * Do not rapidly move either Joystick around, as this can cause the robot to become unstable. Smooth, minor movements and adjustments make for a smoother ride. 
 
+# Misc.
 
-# References
+### Recompiling sixpair:
+
+`$ gcc -o sixpair sixpair.c -lusb`
+
+### References
 * <https://help.ubuntu.com/community/Sixaxis>
