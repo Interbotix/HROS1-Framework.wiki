@@ -17,12 +17,12 @@
 * [[walk_tuner]]
 * [[ps3_demo]]
 
-**Raspberry Pi Build & Notes**
+**Raspberry Pi Build**
 * [[Flashing Raspian Image]]
 * [[Debian Library Dependencies]]
 * [[Compiling]]
 
-**Edison Yocto Build & Notes (legacy)**
+**Edison Yocto Build (legacy)**
 * [[Flashing Edison Image]]
 * [[Compiling]]
 * [[Edison Yocto Build Notes]]
