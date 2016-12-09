@@ -96,11 +96,17 @@ If everything went well you should see something like:
 
 * Finally exit the Bluetooth configuration tool and restart the Raspberry Pi.
 
-`quit`
+` quit`
 
-`sudo reboot`
+` sudo reboot`
 
-When the RPI finishes rebooting, you should be able to press the PS button on your Sixaxis controller and see all 4 LEDs flash before a single one will stay lit, indicating a connection to the RPI. At this point you should be able to compile ps3_demo and run it using the Sixaxis controller.
+Once you have logged back in press the PS button to test the connection. The LEDs should briefly flash, then just one LED should remain lit. You can then use the following command to list the connected joysticks:
+
+` ls /dev/input/js*`
+
+At least one should be shown, probably /dev/input/js0. You can test if the PS3 controller is working using the device name from the last command with jstest:
+
+` jstest /dev/input/js0`
 
 ### Compiling ps3_demo
 The Makefile for ps3_demo is found here: 
@@ -117,8 +123,8 @@ Note: It is highly recommended that you have a 2nd person 'spot' the robot while
 
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
 2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect. Ensure your Arbotix-Pro subcontroller has been reconnected to your Edison/RPi if it was disconnected for pairing.
-3. To start the demo, execute the corresponding startup script. `$ ./start_edison` or `$ sudo ./start_rpi` This will move the robot into the sitting position and await for a connection with the Sixaxis controller before continuing.
-4. Press the PS button on the Sixaxis controller. All 4 LEDs should blink rapidly until connection is made to the robot. Upon connection the Sixaxis will vibrate once and then assign a single LED to indicate channel. Press the PS button again to toggle standby mode, when in standby the robot will not respond to commands and all 4 LEDs will sequentially light up indicating standby. DO NOT set down the controller before putting it into standby mode.
+3. To start the demo, execute the corresponding startup script. `$ sudo ./demo` This will move the robot into the sitting position and await for a connection with the Sixaxis controller before continuing.
+4. Press the PS button on the Sixaxis controller. All 4 LEDs should blink rapidly until connection is made to the robot. Upon connection the Sixaxis will assign a single LED to indicate channel. Press the PS button again to toggle standby mode, when in standby the robot will not respond to commands. DO NOT set down the controller before putting it into standby mode.
 5. From the robot's sitting position, press Triangle to move the robot into Walk Ready.
 6. Once in Walk Ready position, use the Left Joystick to test head movement. If the head is colliding with any of the frame or 3D shell components, you may need to adjust the CW/CCW Angle limits of the head servos using the [[dxl_monitor]] utility.
 7. Press R1 to initiate an Action Page Play. When this completes, the robot will be in the standing position. Press Triangle to go back to Walk Ready. 
