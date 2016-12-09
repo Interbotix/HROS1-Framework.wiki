@@ -10,22 +10,22 @@ This guide is intended for the Intel Edison, though the ps3_demo also functions 
 
 ### Bluetooth & ps3_demo dependencies: 
 
-**Edison/Yocto:**
-We are currently using a Yocto build with Bluez4. Bluez5 has builtin SixAxis support but the bluetooth daemon interface has changed, and thus we will need to update a few things to bring code up to Bluez5+ support. 
-
-If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. If your Edison is running Bluez5, edit the start_edison script and replace the 'killall bluetoothd' command with 'hciconfig hci0 up' which toggles the stack in the same way. 
-
-
 **RaspberryPi/Raspbian:**
 ps3_demo support is in testing. You will need the following libraries to run this project:
 
 `$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
 
+**Edison/Yocto (LEGACY):**
+We are currently using a Yocto build with Bluez4. BlueZ5 is supported as of the latest update to the Framework.
+
+If you add the Edison community repos and run `$ opkg update` it may overwrite your Bluez4 install with Bluez5. If your Edison is running Bluez5, edit the start_edison script and replace the 'killall bluetoothd' command with 'hciconfig hci0 up' which toggles the stack in the same way. 
+
 ### Pairing the SixAxis controller to your Robot
 
 The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder. There is a pre-compiled version for the RPi as well as the Edison variants (sixpair_rpi or sixpair_edison respectively).
 
-Edison only, turn on bluetooth: `$ rfkill unblock bluetooth`
+
+**LEGACY -** Edison only, turn on bluetooth: `$ rfkill unblock bluetooth`
 
 1. Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
 2. Run sixpair `$ sudo ./sixpair_rpi` or `$ ./sixpair_edison`
@@ -34,7 +34,7 @@ Edison only, turn on bluetooth: `$ rfkill unblock bluetooth`
 `Setting master bd_addr to xx:xx:xx:xx:xx:xx`
 4. Disconnect the USB cable (Note: For Edison, reconnect Arbotix-Pro to USB OTG Port on Edison Mini Breakout Board).
 
-Recompiling sixpair (SEE [FAQ & TROUBLESHOOTING] (https://github.com/Interbotix/HROS1-Framework/wiki/Troubleshooting) FOR KNOWN EDISON BUG. Build is missing libusb for sixpair in current Yocto-Edison image.):
+Recompiling sixpair:
 
 `$ gcc -o sixpair sixpair.c -lusb`
 
