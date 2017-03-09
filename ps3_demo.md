@@ -19,7 +19,7 @@ We are currently using a Yocto build with Bluez4. BlueZ5 is supported as of the 
 The SixAxis must first be paired to the robot prior to use. We use a simple program called sixpair that is available inside the `project/ps3_demo/sixpair` folder. There is a pre-compiled version for the RPi as well as the Edison variants (sixpair_rpi or sixpair_edison respectively).
 
 
-**LEGACY -** Edison only, turn on bluetooth: `$ rfkill unblock bluetooth`
+* (Edison only) turn on bluetooth: `$ rfkill unblock bluetooth`
 
 *  Connect the controller to a USB port. (Note: For Edison,  You will need to first disconnect the Arbotix-Pro from USB OTG port on Edison Mini Breakout Board).
 *  Run sixpair: 
