@@ -22,13 +22,13 @@ To setup your HR-OS1 kit, check out each link in the following list. Make sure t
 		<ul>
 			<li>[[Setting DYNAMIXEL Servo ID with the DXL_Monitor]] - Recommended Command Line Interface
 			<li><a href="https://www.youtube.com/watch?v=SCO_8nrldDE">Setting DYNAMIXEL Servo ID with RoboPlus / DYNAMIXEL Wizard</a> - Optional GUI interface (Windows Only)
-		</ul>
+		
 	<li><a href="https://github.com/Interbotix/HROS1-Framework/wiki/ps3_demo#pairing-the-sixaxis-controller-to-your-robot">Pair PS3 Controller to Intel Edison or RPi2</a>
 	<li><a href="http://learn.trossenrobotics.com/projects/155-hr-os1-kit-assembly-guide.html">Robot Assembly Guide </a>
 	<li>[[rme]] Robot Motion Editor for robot animation and playback.
 	<li>[[ps3_demo]] PS3 Sixaxis controller demo, WIP/unstable
 	<li>[[node_server]] Node.js API Server, WIP
-
+</ul>
 </ol>
 
 References and recommended reading:
